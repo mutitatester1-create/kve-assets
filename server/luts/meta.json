@@ -1,0 +1,304 @@
+{
+  "categories": {
+    "cinematic": {
+      "name": "Cinematic",
+      "name_km": "ភាពយន្ត"
+    },
+    "vivid": {
+      "name": "Vivid",
+      "name_km": "រស់រវើក"
+    },
+    "warm": {
+      "name": "Warm",
+      "name_km": "កក់ក្តៅ"
+    },
+    "cool": {
+      "name": "Cool",
+      "name_km": "ត្រជាក់"
+    },
+    "vintage": {
+      "name": "Vintage & Faded",
+      "name_km": "បុរាណ និងស្រអាប់"
+    },
+    "black-white": {
+      "name": "Black & White",
+      "name_km": "ស-ខ្មៅ"
+    },
+    "camera": {
+      "name": "Camera",
+      "name_km": "កាមេរ៉ា"
+    }
+  },
+  "luts": {
+    "black-white/matte-mono": {
+      "name": "Matte Mono",
+      "name_km": "ស-ខ្មៅ ម៉ាត់",
+      "source": "Clayton 33.CUBE"
+    },
+    "black-white/soft-mono": {
+      "name": "Soft Mono",
+      "name_km": "ស-ខ្មៅ ទន់",
+      "source": "SoftBlackAndWhite.cube"
+    },
+    "camera/bmpcc-4k-film-to-video": {
+      "name": "BMPCC 4K Film to Video",
+      "name_km": "Blackmagic Film ទៅវីដេអូ",
+      "source": "Blackmagic Pocket 4K Film to Extended Video.cube"
+    },
+    "cinematic/action": {
+      "name": "Action",
+      "name_km": "សកម្មភាព",
+      "source": "Reeve 38.CUBE"
+    },
+    "cinematic/blockbuster": {
+      "name": "Blockbuster",
+      "name_km": "ភាពយន្តធំ",
+      "source": "Byers 11.CUBE"
+    },
+    "cinematic/cold-chrome": {
+      "name": "Cold Chrome",
+      "name_km": "ក្រូមត្រជាក់",
+      "source": "ColdChrome.cube"
+    },
+    "cinematic/dark-moody": {
+      "name": "Dark & Moody",
+      "name_km": "ងងឹត និងស្ងប់",
+      "source": "DarkAndSomber.cube"
+    },
+    "cinematic/desert-haze": {
+      "name": "Desert Haze",
+      "name_km": "វាលខ្សាច់ស្រអាប់",
+      "source": "Paladin 1875.CUBE"
+    },
+    "cinematic/film-stock": {
+      "name": "Film Stock",
+      "name_km": "ហ្វីលភាពយន្ត",
+      "source": "Chemical 168.CUBE"
+    },
+    "cinematic/golden-teal": {
+      "name": "Golden Teal",
+      "name_km": "មាស និងខៀវបៃតង",
+      "source": "07_Cinematic LUTs_Flavin.cube"
+    },
+    "cinematic/indie-film": {
+      "name": "Indie Film",
+      "name_km": "ភាពយន្តឯករាជ្យ",
+      "source": "Remy 24.CUBE"
+    },
+    "cinematic/jungle-teal": {
+      "name": "Jungle Teal",
+      "name_km": "ព្រៃខៀវបៃតង",
+      "source": "Vireo 37.CUBE"
+    },
+    "cinematic/night-city": {
+      "name": "Night City",
+      "name_km": "ទីក្រុងពេលយប់",
+      "source": "Neon 770.CUBE"
+    },
+    "cinematic/orange-teal": {
+      "name": "Orange & Teal",
+      "name_km": "ទឹកក្រូច និងខៀវ",
+      "source": "OrangeAndBlue.cube"
+    },
+    "cinematic/summer-film": {
+      "name": "Summer Film",
+      "name_km": "ភាពយន្តរដូវក្តៅ",
+      "source": "Domingo 145.CUBE"
+    },
+    "cinematic/sunset-film": {
+      "name": "Sunset Film",
+      "name_km": "ភាពយន្តថ្ងៃលិច",
+      "source": "Hyla 68.CUBE"
+    },
+    "cinematic/teal-film": {
+      "name": "Teal Film",
+      "name_km": "ភាពយន្តខៀវបៃតង",
+      "source": "McKinnon 75.CUBE"
+    },
+    "cinematic/western": {
+      "name": "Western",
+      "name_km": "បស្ចិមប្រទេស",
+      "source": "Django 25.CUBE"
+    },
+    "cool/blue-hour": {
+      "name": "Blue Hour",
+      "name_km": "ម៉ោងខៀវ",
+      "source": "BlueHour.cube"
+    },
+    "cool/blue-steel": {
+      "name": "Blue Steel",
+      "name_km": "ដែកខៀវ",
+      "source": "BlueArchitecture.cube"
+    },
+    "cool/cold-teal": {
+      "name": "Cold Teal",
+      "name_km": "ខៀវបៃតងត្រជាក់",
+      "source": "Cubicle 99.CUBE"
+    },
+    "cool/fresh-cool": {
+      "name": "Fresh Cool",
+      "name_km": "ត្រជាក់ស្រស់",
+      "source": "lut_1.rabbit-5639615.cube"
+    },
+    "cool/winter-mute": {
+      "name": "Winter Mute",
+      "name_km": "រដូវរងាស្ងប់",
+      "source": "Fusion 88.CUBE"
+    },
+    "vintage/bright-cine": {
+      "name": "Bright Cine",
+      "name_km": "ភាពយន្តភ្លឺ",
+      "source": "FGCineBright.cube"
+    },
+    "vintage/coffee-fade": {
+      "name": "Coffee Fade",
+      "name_km": "កាហ្វេស្រអាប់",
+      "source": "Arabica 12.CUBE"
+    },
+    "vintage/faded-film": {
+      "name": "Faded Film",
+      "name_km": "ហ្វីលស្រអាប់",
+      "source": "Sprocket 231.CUBE"
+    },
+    "vintage/matte": {
+      "name": "Matte",
+      "name_km": "ម៉ាត់",
+      "source": "Trent 18.CUBE"
+    },
+    "vintage/mint-fade": {
+      "name": "Mint Fade",
+      "name_km": "ស្រអាប់ស្លឹកជី",
+      "source": "Lucky 64.CUBE"
+    },
+    "vintage/muted-film": {
+      "name": "Muted Film",
+      "name_km": "ហ្វីលស្ងាត់",
+      "source": "Cobi 3.CUBE"
+    },
+    "vintage/old-photo": {
+      "name": "Old Photo",
+      "name_km": "រូបថតចាស់",
+      "source": "Zeke 39.CUBE"
+    },
+    "vintage/pastel": {
+      "name": "Pastel",
+      "name_km": "ពណ៌ស្រាល",
+      "source": "Milo 5.CUBE"
+    },
+    "vintage/pop-matte": {
+      "name": "Pop Matte",
+      "name_km": "ម៉ាត់រស់រវើក",
+      "source": "Teigen 28.CUBE"
+    },
+    "vintage/retro-fade": {
+      "name": "Retro Fade",
+      "name_km": "រេត្រូស្រអាប់",
+      "source": "Pasadena 21.CUBE"
+    },
+    "vintage/warm-fade": {
+      "name": "Warm Fade",
+      "name_km": "ស្រអាប់កក់ក្តៅ",
+      "source": "Faded 47.CUBE"
+    },
+    "vivid/clear-sky": {
+      "name": "Clear Sky",
+      "name_km": "មេឃស្រឡះ",
+      "source": "Contrail 35.CUBE"
+    },
+    "vivid/crisp": {
+      "name": "Crisp",
+      "name_km": "ច្បាស់ល្អ",
+      "source": "Azrael 93.CUBE"
+    },
+    "vivid/crisp-autumn": {
+      "name": "Crisp Autumn",
+      "name_km": "រដូវស្លឹកឈើជ្រុះ",
+      "source": "CrispAutumn.cube"
+    },
+    "vivid/dragon-fruit": {
+      "name": "Dragon Fruit",
+      "name_km": "ស្រកានាគ",
+      "source": "Pitaya 15.CUBE"
+    },
+    "vivid/everyday": {
+      "name": "Everyday",
+      "name_km": "ប្រចាំថ្ងៃ",
+      "source": "Zed 32.CUBE"
+    },
+    "vivid/hard-boost": {
+      "name": "Hard Boost",
+      "name_km": "ពង្រឹងខ្លាំង",
+      "source": "HardBoost.cube"
+    },
+    "vivid/lush-green": {
+      "name": "Lush Green",
+      "name_km": "បៃតងស្រស់",
+      "source": "LushGreen.cube"
+    },
+    "vivid/morning-glow": {
+      "name": "Morning Glow",
+      "name_km": "ពន្លឺព្រឹក",
+      "source": "LongBeachMorning.cube"
+    },
+    "vivid/natural-boost": {
+      "name": "Natural Boost",
+      "name_km": "ធម្មជាតិរស់",
+      "source": "NaturalBoost.cube"
+    },
+    "vivid/punchy": {
+      "name": "Punchy",
+      "name_km": "ខ្លាំងក្លា",
+      "source": "Ava 614.CUBE"
+    },
+    "vivid/rich-contrast": {
+      "name": "Rich Contrast",
+      "name_km": "កម្រិតពណ៌ខ្លាំង",
+      "source": "Clouseau 54.CUBE"
+    },
+    "vivid/urban": {
+      "name": "Urban",
+      "name_km": "ទីក្រុង",
+      "source": "Lenox 340.CUBE"
+    },
+    "vivid/vivid": {
+      "name": "Vivid",
+      "name_km": "រស់រវើក",
+      "source": "Vivid LUTs 1.cube"
+    },
+    "vivid/vivid-green": {
+      "name": "Vivid Green",
+      "name_km": "បៃតងរស់រវើក",
+      "source": "Vivid LUTs 2.cube"
+    },
+    "warm/amber-glow": {
+      "name": "Amber Glow",
+      "name_km": "ពន្លឺលឿងទុំ",
+      "source": "Bourbon 64.CUBE"
+    },
+    "warm/beach-day": {
+      "name": "Beach Day",
+      "name_km": "ថ្ងៃឆ្នេរ",
+      "source": "Waves.cube"
+    },
+    "warm/cozy-warm": {
+      "name": "Cozy Warm",
+      "name_km": "កក់ក្តៅស្រួល",
+      "source": "Tweed 71.CUBE"
+    },
+    "warm/golden-day": {
+      "name": "Golden Day",
+      "name_km": "ថ្ងៃមាស",
+      "source": "Korben 214.CUBE"
+    },
+    "warm/magic-hour": {
+      "name": "Magic Hour",
+      "name_km": "ម៉ោងមាស",
+      "source": "MagicHour.cube"
+    },
+    "warm/soft-warm": {
+      "name": "Soft Warm",
+      "name_km": "កក់ក្តៅទន់",
+      "source": "Folger 50.CUBE"
+    }
+  }
+}
