@@ -1,0 +1,46 @@
+{
+  "animated": {
+    "name": "Animated",
+    "name_km": "ស្ទីកឃ័រមានចលនា"
+  },
+  "faces": {
+    "name": "Faces & Reactions",
+    "name_km": "មុខ និងប្រតិកម្ម"
+  },
+  "love": {
+    "name": "Love & Hearts",
+    "name_km": "ស្នេហា និងបេះដូង"
+  },
+  "party": {
+    "name": "Party & Celebration",
+    "name_km": "ពិធីជប់លៀង និងអបអរ"
+  },
+  "hands": {
+    "name": "Hands & Gestures",
+    "name_km": "ដៃ និងកាយវិការ"
+  },
+  "animals": {
+    "name": "Animals",
+    "name_km": "សត្វ"
+  },
+  "food": {
+    "name": "Food & Drink",
+    "name_km": "អាហារ និងភេសជ្ជៈ"
+  },
+  "travel": {
+    "name": "Travel, Weather & Nature",
+    "name_km": "ដំណើរកម្សាន្ត អាកាសធាតុ និងធម្មជាតិ"
+  },
+  "objects": {
+    "name": "Objects",
+    "name_km": "វត្ថុ"
+  },
+  "arrows-shapes": {
+    "name": "Arrows, Bubbles & Symbols",
+    "name_km": "ព្រួញ ពពុះសម្ដី និងនិមិត្តសញ្ញា"
+  },
+  "khmer": {
+    "name": "Cambodia",
+    "name_km": "កម្ពុជា"
+  }
+}

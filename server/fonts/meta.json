@@ -1,0 +1,632 @@
+{
+  "khmer-classic/battambang-thin": {
+    "name": "Battambang Thin",
+    "family": "Battambang",
+    "weight": 100,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Danh Hong",
+    "source": "https://github.com/google/fonts/tree/main/ofl/battambang",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-classic/suwannaphum-thin": {
+    "name": "Suwannaphum Thin",
+    "family": "Suwannaphum",
+    "weight": 100,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Danh Hong",
+    "source": "https://github.com/google/fonts/tree/main/ofl/suwannaphum",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-classic/battambang-light": {
+    "name": "Battambang Light",
+    "family": "Battambang",
+    "weight": 300,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Danh Hong",
+    "source": "https://github.com/google/fonts/tree/main/ofl/battambang",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-classic/suwannaphum-light": {
+    "name": "Suwannaphum Light",
+    "family": "Suwannaphum",
+    "weight": 300,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Danh Hong",
+    "source": "https://github.com/google/fonts/tree/main/ofl/suwannaphum",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-classic/battambang-black": {
+    "name": "Battambang Black",
+    "family": "Battambang",
+    "weight": 900,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Danh Hong",
+    "source": "https://github.com/google/fonts/tree/main/ofl/battambang",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-classic/suwannaphum-black": {
+    "name": "Suwannaphum Black",
+    "family": "Suwannaphum",
+    "weight": 900,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Danh Hong",
+    "source": "https://github.com/google/fonts/tree/main/ofl/suwannaphum",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-classic/hanuman-light": {
+    "name": "Hanuman Light",
+    "family": "Hanuman",
+    "weight": 300,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Danh Hong",
+    "source": "https://github.com/google/fonts/tree/main/ofl/hanuman",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-classic/hanuman-bold": {
+    "name": "Hanuman Bold",
+    "family": "Hanuman",
+    "weight": 700,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Danh Hong",
+    "source": "https://github.com/google/fonts/tree/main/ofl/hanuman",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-classic/hanuman-black": {
+    "name": "Hanuman Black",
+    "family": "Hanuman",
+    "weight": 900,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Danh Hong",
+    "source": "https://github.com/google/fonts/tree/main/ofl/hanuman",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-classic/noto-serif-khmer-regular": {
+    "name": "Noto Serif Khmer Regular",
+    "family": "Noto Serif Khmer",
+    "weight": 400,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Google (Noto project)",
+    "source": "https://github.com/google/fonts/tree/main/ofl/notoserifkhmer",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-classic/noto-serif-khmer-bold": {
+    "name": "Noto Serif Khmer Bold",
+    "family": "Noto Serif Khmer",
+    "weight": 700,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Google (Noto project)",
+    "source": "https://github.com/google/fonts/tree/main/ofl/notoserifkhmer",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-classic/noto-serif-khmer-black": {
+    "name": "Noto Serif Khmer Black",
+    "family": "Noto Serif Khmer",
+    "weight": 900,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Google (Noto project)",
+    "source": "https://github.com/google/fonts/tree/main/ofl/notoserifkhmer",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-classic/khmer-regular": {
+    "name": "Khmer Regular",
+    "family": "Khmer",
+    "weight": 400,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Danh Hong",
+    "source": "https://github.com/google/fonts/tree/main/ofl/khmer",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-classic/mondulkiri-regular": {
+    "name": "Mondulkiri Regular",
+    "family": "Khmer Mondulkiri",
+    "weight": 400,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "SIL Global",
+    "source": "https://software.sil.org/mondulkiri/",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-classic/mondulkiri-bold": {
+    "name": "Mondulkiri Bold",
+    "family": "Khmer Mondulkiri",
+    "weight": 700,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "SIL Global",
+    "source": "https://software.sil.org/mondulkiri/",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-modern/kantumruy-pro-light": {
+    "name": "Kantumruy Pro Light",
+    "family": "Kantumruy Pro",
+    "weight": 300,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Tep Sovichet, Wei Huang",
+    "source": "https://github.com/google/fonts/tree/main/ofl/kantumruypro",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-modern/kantumruy-pro-medium": {
+    "name": "Kantumruy Pro Medium",
+    "family": "Kantumruy Pro",
+    "weight": 500,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Tep Sovichet, Wei Huang",
+    "source": "https://github.com/google/fonts/tree/main/ofl/kantumruypro",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-modern/kantumruy-pro-bold": {
+    "name": "Kantumruy Pro Bold",
+    "family": "Kantumruy Pro",
+    "weight": 700,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Tep Sovichet, Wei Huang",
+    "source": "https://github.com/google/fonts/tree/main/ofl/kantumruypro",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-modern/noto-sans-khmer-light": {
+    "name": "Noto Sans Khmer Light",
+    "family": "Noto Sans Khmer",
+    "weight": 300,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Google (Noto project)",
+    "source": "https://github.com/google/fonts/tree/main/ofl/notosanskhmer",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-modern/noto-sans-khmer-bold": {
+    "name": "Noto Sans Khmer Bold",
+    "family": "Noto Sans Khmer",
+    "weight": 700,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Google (Noto project)",
+    "source": "https://github.com/google/fonts/tree/main/ofl/notosanskhmer",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-modern/noto-sans-khmer-black": {
+    "name": "Noto Sans Khmer Black",
+    "family": "Noto Sans Khmer",
+    "weight": 900,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Google (Noto project)",
+    "source": "https://github.com/google/fonts/tree/main/ofl/notosanskhmer",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-modern/nokora-thin": {
+    "name": "Nokora Thin",
+    "family": "Nokora",
+    "weight": 100,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Danh Hong",
+    "source": "https://github.com/google/fonts/tree/main/ofl/nokora",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-modern/nokora-light": {
+    "name": "Nokora Light",
+    "family": "Nokora",
+    "weight": 300,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Danh Hong",
+    "source": "https://github.com/google/fonts/tree/main/ofl/nokora",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-modern/nokora-bold": {
+    "name": "Nokora Bold",
+    "family": "Nokora",
+    "weight": 700,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Danh Hong",
+    "source": "https://github.com/google/fonts/tree/main/ofl/nokora",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-modern/nokora-black": {
+    "name": "Nokora Black",
+    "family": "Nokora",
+    "weight": 900,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Danh Hong",
+    "source": "https://github.com/google/fonts/tree/main/ofl/nokora",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-modern/busra-light": {
+    "name": "Busra Light",
+    "family": "Busra",
+    "weight": 300,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "SIL Global",
+    "source": "https://software.sil.org/busra/",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-modern/busra-regular": {
+    "name": "Busra Regular",
+    "family": "Busra",
+    "weight": 400,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "SIL Global",
+    "source": "https://software.sil.org/busra/",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-modern/busra-semibold": {
+    "name": "Busra SemiBold",
+    "family": "Busra",
+    "weight": 600,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "SIL Global",
+    "source": "https://software.sil.org/busra/",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-modern/busra-bold": {
+    "name": "Busra Bold",
+    "family": "Busra",
+    "weight": 700,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "SIL Global",
+    "source": "https://software.sil.org/busra/",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-decorative/kantumruy-pro-italic": {
+    "name": "Kantumruy Pro Italic",
+    "family": "Kantumruy Pro",
+    "weight": 400,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Tep Sovichet, Wei Huang",
+    "source": "https://github.com/google/fonts/tree/main/ofl/kantumruypro",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-decorative/kantumruy-pro-bold-italic": {
+    "name": "Kantumruy Pro Bold Italic",
+    "family": "Kantumruy Pro",
+    "weight": 700,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Tep Sovichet, Wei Huang",
+    "source": "https://github.com/google/fonts/tree/main/ofl/kantumruypro",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-decorative/mondulkiri-italic": {
+    "name": "Mondulkiri Italic",
+    "family": "Khmer Mondulkiri",
+    "weight": 400,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "SIL Global",
+    "source": "https://software.sil.org/mondulkiri/",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-decorative/mondulkiri-bold-italic": {
+    "name": "Mondulkiri Bold Italic",
+    "family": "Khmer Mondulkiri",
+    "weight": 700,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "SIL Global",
+    "source": "https://software.sil.org/mondulkiri/",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-decorative/noto-serif-khmer-condensed-black": {
+    "name": "Noto Serif Khmer Condensed Black",
+    "family": "Noto Serif Khmer Condensed",
+    "weight": 900,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Google (Noto project)",
+    "source": "https://github.com/google/fonts/tree/main/ofl/notoserifkhmer",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-decorative/noto-sans-khmer-condensed-black": {
+    "name": "Noto Sans Khmer Condensed Black",
+    "family": "Noto Sans Khmer Condensed",
+    "weight": 900,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Google (Noto project)",
+    "source": "https://github.com/google/fonts/tree/main/ofl/notosanskhmer",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "khmer-decorative/noto-serif-khmer-extracondensed-thin": {
+    "name": "Noto Serif Khmer ExtraCondensed Thin",
+    "family": "Noto Serif Khmer ExtraCondensed",
+    "weight": 100,
+    "script": "khmer",
+    "license": "OFL-1.1",
+    "author": "Google (Noto project)",
+    "source": "https://github.com/google/fonts/tree/main/ofl/notoserifkhmer",
+    "sample": "សួស្តី ពិភពលោក"
+  },
+  "latin-bold/bebas-neue-regular": {
+    "name": "Bebas Neue",
+    "family": "Bebas Neue",
+    "weight": 400,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "Ryoichi Tsunekawa (Dharma Type)",
+    "source": "https://github.com/google/fonts/tree/main/ofl/bebasneue",
+    "sample": "Hello World"
+  },
+  "latin-bold/anton-regular": {
+    "name": "Anton",
+    "family": "Anton",
+    "weight": 400,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "Vernon Adams",
+    "source": "https://github.com/google/fonts/tree/main/ofl/anton",
+    "sample": "Hello World"
+  },
+  "latin-bold/archivo-black-regular": {
+    "name": "Archivo Black",
+    "family": "Archivo Black",
+    "weight": 400,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "Omnibus-Type",
+    "source": "https://github.com/google/fonts/tree/main/ofl/archivoblack",
+    "sample": "Hello World"
+  },
+  "latin-bold/oswald-bold": {
+    "name": "Oswald Bold",
+    "family": "Oswald",
+    "weight": 700,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "Vernon Adams, Kalapi Gajjar, Cyreal",
+    "source": "https://github.com/google/fonts/tree/main/ofl/oswald",
+    "sample": "Hello World"
+  },
+  "latin-bold/montserrat-black": {
+    "name": "Montserrat Black",
+    "family": "Montserrat",
+    "weight": 900,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "Julieta Ulanovsky, Sol Matas, Juan Pablo del Peral, Jacques Le Bailly",
+    "source": "https://github.com/google/fonts/tree/main/ofl/montserrat",
+    "sample": "Hello World"
+  },
+  "latin-bold/poppins-bold": {
+    "name": "Poppins Bold",
+    "family": "Poppins",
+    "weight": 700,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "Indian Type Foundry, Jonny Pinhorn, Ninad Kale",
+    "source": "https://github.com/google/fonts/tree/main/ofl/poppins",
+    "sample": "Hello World"
+  },
+  "latin-bold/poppins-black": {
+    "name": "Poppins Black",
+    "family": "Poppins",
+    "weight": 900,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "Indian Type Foundry, Jonny Pinhorn, Ninad Kale",
+    "source": "https://github.com/google/fonts/tree/main/ofl/poppins",
+    "sample": "Hello World"
+  },
+  "latin-script/pacifico-regular": {
+    "name": "Pacifico",
+    "family": "Pacifico",
+    "weight": 400,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "Vernon Adams, Jacques Le Bailly, Botjo Nikoltchev, Ani Petrova",
+    "source": "https://github.com/google/fonts/tree/main/ofl/pacifico",
+    "sample": "Hello World"
+  },
+  "latin-script/lobster-regular": {
+    "name": "Lobster",
+    "family": "Lobster",
+    "weight": 400,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "Impallari Type",
+    "source": "https://github.com/google/fonts/tree/main/ofl/lobster",
+    "sample": "Hello World"
+  },
+  "latin-script/dancing-script-bold": {
+    "name": "Dancing Script Bold",
+    "family": "Dancing Script",
+    "weight": 700,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "Impallari Type",
+    "source": "https://github.com/googlefonts/DancingScript/blob/master/fonts/ttf/DancingScript-Bold.ttf",
+    "sample": "Hello World"
+  },
+  "latin-script/satisfy-regular": {
+    "name": "Satisfy",
+    "family": "Satisfy",
+    "weight": 400,
+    "script": "latin",
+    "license": "Apache-2.0",
+    "author": "Sideshow",
+    "source": "https://github.com/google/fonts/tree/main/apache/satisfy",
+    "sample": "Hello World"
+  },
+  "latin-script/kaushan-script-regular": {
+    "name": "Kaushan Script",
+    "family": "Kaushan Script",
+    "weight": 400,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "Impallari Type",
+    "source": "https://github.com/google/fonts/tree/main/ofl/kaushanscript",
+    "sample": "Hello World"
+  },
+  "latin-script/caveat-bold": {
+    "name": "Caveat Bold",
+    "family": "Caveat",
+    "weight": 700,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "Impallari Type",
+    "source": "https://github.com/google/fonts/tree/main/ofl/caveat",
+    "sample": "Hello World"
+  },
+  "latin-script/permanent-marker-regular": {
+    "name": "Permanent Marker",
+    "family": "Permanent Marker",
+    "weight": 400,
+    "script": "latin",
+    "license": "Apache-2.0",
+    "author": "Font Diner",
+    "source": "https://github.com/google/fonts/tree/main/apache/permanentmarker",
+    "sample": "Hello World"
+  },
+  "latin-fun/bangers-regular": {
+    "name": "Bangers",
+    "family": "Bangers",
+    "weight": 400,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "Vernon Adams",
+    "source": "https://github.com/google/fonts/tree/main/ofl/bangers",
+    "sample": "Hello World"
+  },
+  "latin-fun/luckiest-guy-regular": {
+    "name": "Luckiest Guy",
+    "family": "Luckiest Guy",
+    "weight": 400,
+    "script": "latin",
+    "license": "Apache-2.0",
+    "author": "Astigmatic",
+    "source": "https://github.com/google/fonts/tree/main/apache/luckiestguy",
+    "sample": "Hello World"
+  },
+  "latin-fun/fredoka-bold": {
+    "name": "Fredoka Bold",
+    "family": "Fredoka",
+    "weight": 700,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "Milena Brandão, Hafontia",
+    "source": "https://github.com/google/fonts/tree/main/ofl/fredoka",
+    "sample": "Hello World"
+  },
+  "latin-fun/press-start-2p-regular": {
+    "name": "Press Start 2P",
+    "family": "Press Start 2P",
+    "weight": 400,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "CodeMan38",
+    "source": "https://github.com/google/fonts/tree/main/ofl/pressstart2p",
+    "sample": "Hello World"
+  },
+  "latin-fun/monoton-regular": {
+    "name": "Monoton",
+    "family": "Monoton",
+    "weight": 400,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "Vernon Adams",
+    "source": "https://github.com/google/fonts/tree/main/ofl/monoton",
+    "sample": "Hello World"
+  },
+  "latin-fun/bungee-regular": {
+    "name": "Bungee",
+    "family": "Bungee",
+    "weight": 400,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "David Jonathan Ross",
+    "source": "https://github.com/google/fonts/tree/main/ofl/bungee",
+    "sample": "Hello World"
+  },
+  "latin-fun/shrikhand-regular": {
+    "name": "Shrikhand",
+    "family": "Shrikhand",
+    "weight": 400,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "Jonny Pinhorn",
+    "source": "https://github.com/google/fonts/tree/main/ofl/shrikhand",
+    "sample": "Hello World"
+  },
+  "latin-fun/titan-one-regular": {
+    "name": "Titan One",
+    "family": "Titan One",
+    "weight": 400,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "Rodrigo Fuenzalida",
+    "source": "https://github.com/google/fonts/tree/main/ofl/titanone",
+    "sample": "Hello World"
+  },
+  "latin-elegant/abril-fatface-regular": {
+    "name": "Abril Fatface",
+    "family": "Abril Fatface",
+    "weight": 400,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "TypeTogether",
+    "source": "https://github.com/google/fonts/tree/main/ofl/abrilfatface",
+    "sample": "Hello World"
+  },
+  "latin-elegant/dm-serif-display-regular": {
+    "name": "DM Serif Display",
+    "family": "DM Serif Display",
+    "weight": 400,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "Colophon Foundry",
+    "source": "https://github.com/google/fonts/tree/main/ofl/dmserifdisplay",
+    "sample": "Hello World"
+  },
+  "latin-elegant/cinzel-bold": {
+    "name": "Cinzel Bold",
+    "family": "Cinzel",
+    "weight": 700,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "Natanael Gama",
+    "source": "https://github.com/google/fonts/tree/main/ofl/cinzel",
+    "sample": "Hello World"
+  },
+  "latin-elegant/yeseva-one-regular": {
+    "name": "Yeseva One",
+    "family": "Yeseva One",
+    "weight": 400,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "Jovanny Lemonad",
+    "source": "https://github.com/google/fonts/tree/main/ofl/yesevaone",
+    "sample": "Hello World"
+  },
+  "latin-elegant/great-vibes-regular": {
+    "name": "Great Vibes",
+    "family": "Great Vibes",
+    "weight": 400,
+    "script": "latin",
+    "license": "OFL-1.1",
+    "author": "Robert Leuschke",
+    "source": "https://github.com/google/fonts/tree/main/ofl/greatvibes",
+    "sample": "Hello World"
+  }
+}

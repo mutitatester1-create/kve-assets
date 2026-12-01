@@ -1,0 +1,2297 @@
+{
+  "meme/bass-drop-hit": {
+    "name": "Bass Drop Hit",
+    "name_km": "សំឡេងបាសធ្លាក់ខ្លាំង",
+    "duration": 3.2,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from a sine sweep (150 to 40 Hz) and a noise click",
+    "original": "bass-drop-hit (synth)"
+  },
+  "meme/deep-dun": {
+    "name": "Deep Dun",
+    "name_km": "សំឡេងដុនជ្រៅ",
+    "duration": 2.56,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from a low sawtooth chord with sub sine",
+    "original": "deep-dun (synth)"
+  },
+  "meme/dun-dun-dun": {
+    "name": "Dun Dun Dun (Dramatic)",
+    "name_km": "សំឡេងដុន ដុន ដុន តឹងតែង",
+    "duration": 3.32,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from three low sawtooth chord hits",
+    "original": "dun-dun-dun (synth)"
+  },
+  "meme/echo-boom": {
+    "name": "Echo Boom",
+    "name_km": "សំឡេងប៊ូមមានបន្ទរ",
+    "duration": 2.05,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from a sine thump, noise and long echoes",
+    "original": "echo-boom (synth)"
+  },
+  "meme/shock-stab": {
+    "name": "Shock Stab",
+    "name_km": "សំឡេងភ្ញាក់ផ្អើល",
+    "duration": 1.51,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from a dissonant sawtooth cluster with reverb",
+    "original": "shock-stab (synth)"
+  },
+  "meme/suspense-sting": {
+    "name": "Suspense Sting",
+    "name_km": "សំឡេងរង់ចាំតឹងតែង",
+    "duration": 3.6,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from a tremolo sawtooth cluster and a low chord hit",
+    "original": "suspense-sting (synth)"
+  },
+  "meme/dramatic-zoom-hit": {
+    "name": "Dramatic Zoom Hit",
+    "name_km": "សំឡេងហ្សូមទង្គិចខ្លាំង",
+    "duration": 3.61,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from a white-noise riser into a sine boom",
+    "original": "dramatic-zoom-hit (synth)"
+  },
+  "meme/airhorn-blast": {
+    "name": "Air Horn Blast",
+    "name_km": "សំឡេងស៊ីផ្លេខ្លាំង",
+    "duration": 1.75,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from detuned sawtooth chords with clipping",
+    "original": "airhorn-blast (synth)"
+  },
+  "meme/sad-trombone": {
+    "name": "Sad Trombone",
+    "name_km": "សំឡេងត្រែសោកសៅ",
+    "duration": 3.28,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from four descending sawtooth brass notes with vibrato",
+    "original": "sad-trombone (synth)"
+  },
+  "meme/wah-wah-fail": {
+    "name": "Wah Wah Fail",
+    "name_km": "សំឡេងវ៉ា វ៉ា បរាជ័យ",
+    "duration": 1.8,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from two descending sawtooth brass notes",
+    "original": "wah-wah-fail (synth)"
+  },
+  "meme/kazoo-fail": {
+    "name": "Kazoo Fail",
+    "name_km": "សំឡេងកាហ្ស៊ូបរាជ័យ",
+    "duration": 1.96,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from buzzy sawtooth notes with vibrato and formant filters",
+    "original": "kazoo-fail (synth)"
+  },
+  "meme/raspberry": {
+    "name": "Raspberry (Pfft)",
+    "name_km": "សំឡេងផ្លុំមាត់ ពឺត",
+    "duration": 0.9,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from a jittery low pulse train, low-pass filtered",
+    "original": "raspberry (synth)"
+  },
+  "meme/slide-whistle-up": {
+    "name": "Slide Whistle Up",
+    "name_km": "សំឡេងកញ្ចែរអិលឡើង",
+    "duration": 0.75,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from a rising sine sweep with breath noise",
+    "original": "slide-whistle-up (synth)"
+  },
+  "meme/slide-whistle-down": {
+    "name": "Slide Whistle Down",
+    "name_km": "សំឡេងកញ្ចែរអិលចុះ",
+    "duration": 0.9,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from a falling sine sweep with breath noise",
+    "original": "slide-whistle-down (synth)"
+  },
+  "meme/slide-whistle-up-down": {
+    "name": "Slide Whistle Up and Down",
+    "name_km": "សំឡេងកញ្ចែឡើងចុះ",
+    "duration": 1.05,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from rising and falling sine sweeps",
+    "original": "slide-whistle-up-down (synth)"
+  },
+  "meme/zip-away": {
+    "name": "Zip Away",
+    "name_km": "សំឡេងរត់បាត់លឿន",
+    "duration": 0.35,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from a fast rising sine sweep with tremolo",
+    "original": "zip-away (synth)"
+  },
+  "meme/cartoon-boing": {
+    "name": "Cartoon Boing",
+    "name_km": "សំឡេងប៊យតុក្កតា",
+    "duration": 1.18,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from a twangy sawtooth with decaying pitch wobble",
+    "original": "cartoon-boing (synth)"
+  },
+  "meme/cartoon-bonk": {
+    "name": "Cartoon Bonk",
+    "name_km": "សំឡេងគោះក្បាល",
+    "duration": 0.31,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from a woodblock-like sine pitch drop and click",
+    "original": "cartoon-bonk (synth)"
+  },
+  "meme/magic-sparkle": {
+    "name": "Magic Sparkle",
+    "name_km": "សំឡេងវេទមន្តភ្លឺចាំង",
+    "duration": 0.81,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from a rising sine bell arpeggio with echo",
+    "original": "magic-sparkle (synth)"
+  },
+  "meme/twinkle-down": {
+    "name": "Twinkle Down",
+    "name_km": "សំឡេងភ្លឺព្រិចៗចុះ",
+    "duration": 1.12,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from a falling sine bell arpeggio with echo",
+    "original": "twinkle-down (synth)"
+  },
+  "meme/wrong-buzzer": {
+    "name": "Wrong Answer Buzzer",
+    "name_km": "សំឡេងប៊ឺហ្សឺចម្លើយខុស",
+    "duration": 0.9,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from two beating square waves",
+    "original": "wrong-buzzer (synth)"
+  },
+  "meme/correct-ding": {
+    "name": "Correct Answer Ding",
+    "name_km": "សំឡេងឌីងចម្លើយត្រូវ",
+    "duration": 1.6,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from two sine bell tones",
+    "original": "correct-ding (synth)"
+  },
+  "meme/countdown-beeps": {
+    "name": "Countdown Beeps",
+    "name_km": "សំឡេងប៊ីបរាប់ថយក្រោយ",
+    "duration": 3.7,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from sine beeps",
+    "original": "countdown-beeps (synth)"
+  },
+  "meme/digital-glitch": {
+    "name": "Digital Glitch",
+    "name_km": "សំឡេងគាំងឌីជីថល",
+    "duration": 0.89,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from stepped square blips and bit-crushed noise",
+    "original": "digital-glitch (synth)"
+  },
+  "meme/record-scratch": {
+    "name": "Record Scratch",
+    "name_km": "សំឡេងកោសថាស",
+    "duration": 0.79,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from a sawtooth chord with back-and-forth playback rate and noise",
+    "original": "record-scratch (synth)"
+  },
+  "meme/record-stop": {
+    "name": "Record Stop",
+    "name_km": "សំឡេងថាសឈប់",
+    "duration": 1.08,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from a sawtooth chord slowing to a stop",
+    "original": "record-stop (synth)"
+  },
+  "meme/drum-roll": {
+    "name": "Drum Roll",
+    "name_km": "សំឡេងវាយស្គររង់ចាំ",
+    "duration": 3.27,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from a synthesised noise snare roll plus impact/cymbal-crash and impact/kick-thud (fvcalderan, CC0, https://opengameart.org/content/52-cc0-drums-and-synths)",
+    "original": "drum-roll (synth + cymbal0.ogg, kick0.ogg)"
+  },
+  "meme/ba-dum-tss": {
+    "name": "Ba-Dum-Tss (Rimshot)",
+    "name_km": "សំឡេងស្គរ បា-ឌុំ-ឆឹស",
+    "duration": 1.16,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from snare1.ogg, kick0.ogg and cymbal0.ogg by fvcalderan (CC0, https://opengameart.org/content/52-cc0-drums-and-synths)",
+    "original": "snare1.ogg, kick0.ogg, cymbal0.ogg"
+  },
+  "meme/ta-da": {
+    "name": "Ta-Da!",
+    "name_km": "សំឡេងតា-ដា!",
+    "duration": 1.54,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from two sawtooth brass chords",
+    "original": "ta-da (synth)"
+  },
+  "meme/cha-ching": {
+    "name": "Cha-Ching",
+    "name_km": "សំឡេងឆា-ឈីង លុយចូល",
+    "duration": 0.84,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from synthesised bells plus money/coin-clink-2 (StarNinjas, CC0, https://opengameart.org/content/12-coin-sound-effects)",
+    "original": "synth + coin.5.ogg"
+  },
+  "meme/whip-crack": {
+    "name": "Whip Crack",
+    "name_km": "សំឡេងវាយរំពាត់",
+    "duration": 0.3,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from a synthesised noise crack plus whoosh/whip-swoosh (qubodup, CC0, https://opengameart.org/content/wind-hit-time-morph)",
+    "original": "synth + 60009__qubodup__swosh_22.flac"
+  },
+  "meme/cartoon-pow": {
+    "name": "Cartoon Pow",
+    "name_km": "សំឡេងដាល់ ប៉ាវ",
+    "duration": 0.7,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from a synthesised sine thump plus impact/heavy-punch (Kenney, CC0, https://kenney.nl/assets/impact-sounds)",
+    "original": "synth + impactPunch_heavy_000.ogg"
+  },
+  "meme/slip-and-fall": {
+    "name": "Slip and Fall",
+    "name_km": "សំឡេងរអិលដួល",
+    "duration": 1.08,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from a synthesised falling whistle plus thwack-03 (AntumDeluge, CC0, https://opengameart.org/content/thwack-sounds) and impact/soft-thud (Kenney, CC0)",
+    "original": "synth + thwack-03.wav + impactSoft_heavy_000.ogg"
+  },
+  "meme/crowd-ooh": {
+    "name": "Crowd Ooh",
+    "name_km": "សំឡេងហ្វូងមនុស្ស អូ៎",
+    "duration": 1.9,
+    "license": "CC0-1.0",
+    "author": "AuraVoice (Nocturnal_Vanguard), layered by KVE",
+    "source": "https://opengameart.org/content/oooooooooooooo",
+    "original": "oooooooooo.ogg (6 pitch-shifted layers)"
+  },
+  "meme/awkward-crickets": {
+    "name": "Awkward Crickets",
+    "name_km": "សំឡេងចង្រិតពេលស្ងាត់ឆ្គង",
+    "duration": 3.86,
+    "license": "CC0-1.0",
+    "author": "KVE (synthesised)",
+    "source": "generated with ffmpeg from pulsed sine chirps (two crickets)",
+    "original": "awkward-crickets (synth)"
+  },
+  "meme/group-giggle": {
+    "name": "Group Giggle",
+    "name_km": "សំឡេងសើចគិកគក់",
+    "duration": 5.04,
+    "license": "CC0-1.0",
+    "author": "AuraVoice (Nocturnal_Vanguard)",
+    "source": "https://opengameart.org/content/group-giggling",
+    "original": "group_giggling.ogg"
+  },
+  "meme/man-laughing": {
+    "name": "Man Laughing",
+    "name_km": "សំឡេងបុរសសើច",
+    "duration": 1.8,
+    "license": "CC0-1.0",
+    "author": "Supergeek",
+    "source": "https://opengameart.org/content/do-you-remember-laughter",
+    "original": "ogalaughter_2.ogg"
+  },
+  "meme/small-applause": {
+    "name": "Small Applause",
+    "name_km": "សំឡេងទះដៃតិចៗ",
+    "duration": 3.4,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/well-done",
+    "original": "Well Done CCBY3.flac"
+  },
+  "meme/clown-honk": {
+    "name": "Clown Honk",
+    "name_km": "សំឡេងត្រែត្លុក",
+    "duration": 0.68,
+    "license": "CC0-1.0",
+    "author": "AntumDeluge",
+    "source": "https://opengameart.org/content/bicycle-horn",
+    "original": "bicycle-horn-1.wav"
+  },
+  "meme/double-honk": {
+    "name": "Double Clown Honk",
+    "name_km": "សំឡេងត្រែត្លុកពីរដង",
+    "duration": 0.98,
+    "license": "CC0-1.0",
+    "author": "AntumDeluge",
+    "source": "https://opengameart.org/content/bicycle-horn",
+    "original": "bicycle-horn-1.wav (played twice)"
+  },
+  "meme/heartbeat": {
+    "name": "Heartbeat",
+    "name_km": "សំឡេងបេះដូងលោត",
+    "duration": 2.43,
+    "license": "CC0-1.0",
+    "author": "Independent.nu",
+    "source": "https://opengameart.org/content/heartbeat-single-sound",
+    "original": "heartbeat.mp3_.flac"
+  },
+  "meme/fast-heartbeat": {
+    "name": "Fast Heartbeat",
+    "name_km": "សំឡេងបេះដូងលោតញាប់",
+    "duration": 3.17,
+    "license": "CC0-1.0",
+    "author": "bart",
+    "source": "https://opengameart.org/content/heartbeat-sounds",
+    "original": "heartbeat_fast_0.wav (looped 3x)"
+  },
+  "meme/quiz-timer-ticking": {
+    "name": "Quiz Timer Ticking",
+    "name_km": "សំឡេងនាឡិកាកំណត់ម៉ោង",
+    "duration": 4.67,
+    "license": "CC0-1.0",
+    "author": "bart",
+    "source": "https://opengameart.org/content/ticking-clock",
+    "original": "ticks.zip (tick1, tick2, arranged)"
+  },
+  "meme/tv-static": {
+    "name": "TV Static",
+    "name_km": "សំឡេងទូរទស្សន៍រំខាន",
+    "duration": 2.0,
+    "license": "CC0-1.0",
+    "author": "bretbernhoft",
+    "source": "https://opengameart.org/content/frequency-static-sound-effects",
+    "original": "static1.wav"
+  },
+  "meme/record-spin-up": {
+    "name": "Record Spin Up",
+    "name_km": "សំឡេងថាសចាប់ផ្ដើមវិល",
+    "duration": 4.04,
+    "license": "CC0-1.0",
+    "author": "Aidan_Walker",
+    "source": "https://opengameart.org/content/vinyl",
+    "original": "vinylstart.mp3"
+  },
+  "meme/fanfare": {
+    "name": "Classic Fanfare",
+    "name_km": "សំឡេងត្រែអបអរ",
+    "duration": 2.35,
+    "license": "CC0-1.0",
+    "author": "fvcalderan",
+    "source": "https://opengameart.org/content/classic-fanfare-lick",
+    "original": "fanfare.ogg"
+  },
+  "meme/epic-fanfare": {
+    "name": "Epic Fanfare",
+    "name_km": "សំឡេងត្រែអបអរដ៏អស្ចារ្យ",
+    "duration": 4.62,
+    "license": "CC0-1.0",
+    "author": "Zane Little Music",
+    "source": "https://opengameart.org/content/hyper-ultra-fanfare",
+    "original": "sboe.wav"
+  },
+  "meme/sad-trumpet": {
+    "name": "Sad Trumpet",
+    "name_km": "សំឡេងត្រែចាញ់",
+    "duration": 1.11,
+    "license": "CC0-1.0",
+    "author": "0new4y",
+    "source": "https://opengameart.org/content/game-over-trumpet-sfx",
+    "original": "losetrumpet.wav"
+  },
+  "meme/mystery-sting": {
+    "name": "Mystery Sting",
+    "name_km": "សំឡេងអាថ៌កំបាំង",
+    "duration": 5.06,
+    "license": "CC0-1.0",
+    "author": "railkill",
+    "source": "https://opengameart.org/content/mystery-sting",
+    "original": "mystery_sting.ogg"
+  },
+  "meme/metal-clang-fall": {
+    "name": "Metal Clang Fall",
+    "name_km": "សំឡេងដែកធ្លាក់ក្រាំង",
+    "duration": 1.39,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+    "original": "metal_falling_01.ogg"
+  },
+  "meme/thwack": {
+    "name": "Thwack",
+    "name_km": "សំឡេងវាយផាំង",
+    "duration": 0.31,
+    "license": "CC0-1.0",
+    "author": "AntumDeluge",
+    "source": "https://opengameart.org/content/thwack-sounds",
+    "original": "thwack-05.wav"
+  },
+  "meme/voice-game-over": {
+    "name": "Voice: Game Over",
+    "name_km": "សំឡេងនិយាយ៖ Game Over",
+    "duration": 1.56,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://opengameart.org/content/voiceover-pack-fighter-40-taunts",
+    "original": "game_over.ogg"
+  },
+  "meme/voice-you-win": {
+    "name": "Voice: You Win",
+    "name_km": "សំឡេងនិយាយ៖ You Win",
+    "duration": 1.05,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://opengameart.org/content/voiceover-pack-fighter-40-taunts",
+    "original": "you_win.ogg"
+  },
+  "meme/voice-mission-failed": {
+    "name": "Voice: Mission Failed",
+    "name_km": "សំឡេងនិយាយ៖ Mission Failed",
+    "duration": 1.04,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://opengameart.org/content/voiceover-pack-40-lines",
+    "original": "Male/mission_failed.ogg"
+  },
+  "meme/voice-wrong": {
+    "name": "Voice: Wrong",
+    "name_km": "សំឡេងនិយាយ៖ Wrong",
+    "duration": 0.66,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://opengameart.org/content/voiceover-pack-40-lines",
+    "original": "Male/wrong.ogg"
+  },
+  "meme/voice-correct": {
+    "name": "Voice: Correct",
+    "name_km": "សំឡេងនិយាយ៖ Correct",
+    "duration": 0.6,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://opengameart.org/content/voiceover-pack-40-lines",
+    "original": "Male/correct.ogg"
+  },
+  "meme/voice-lets-try-again": {
+    "name": "Voice: Let's Try Again",
+    "name_km": "សំឡេងនិយាយ៖ Let's Try Again",
+    "duration": 0.99,
+    "license": "CC0-1.0",
+    "author": "ShiniHaize",
+    "source": "https://opengameart.org/content/win-lose-voice-speech",
+    "original": "letstryagain.wav"
+  },
+  "whoosh/quick-swish": {
+    "name": "Quick Swish",
+    "name_km": "សំឡេងវាត់លឿន",
+    "duration": 0.16,
+    "license": "CC0-1.0",
+    "author": "artisticdude",
+    "source": "https://opengameart.org/content/swishes-sound-pack",
+    "original": "swish-9.wav"
+  },
+  "whoosh/short-swish": {
+    "name": "Short Swish",
+    "name_km": "សំឡេងវាត់ខ្លី",
+    "duration": 0.13,
+    "license": "CC0-1.0",
+    "author": "artisticdude",
+    "source": "https://opengameart.org/content/swishes-sound-pack",
+    "original": "swish-3.wav"
+  },
+  "whoosh/swoosh": {
+    "name": "Swoosh",
+    "name_km": "សំឡេងវូស",
+    "duration": 0.58,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes",
+    "original": "swosh-03.flac"
+  },
+  "whoosh/soft-swoosh": {
+    "name": "Soft Swoosh",
+    "name_km": "សំឡេងវូសស្រាល",
+    "duration": 0.51,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes",
+    "original": "swosh-13.flac"
+  },
+  "whoosh/long-swoosh": {
+    "name": "Long Swoosh",
+    "name_km": "សំឡេងវូសវែង",
+    "duration": 0.72,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes",
+    "original": "swosh-24.flac"
+  },
+  "whoosh/fast-whoosh": {
+    "name": "Fast Whoosh",
+    "name_km": "សំឡេងហួសលឿន",
+    "duration": 0.83,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes",
+    "original": "swosh-30.flac"
+  },
+  "whoosh/airy-whoosh": {
+    "name": "Airy Whoosh",
+    "name_km": "សំឡេងខ្យល់ហួស",
+    "duration": 0.94,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes",
+    "original": "swosh-38.flac"
+  },
+  "whoosh/big-swoosh": {
+    "name": "Big Swoosh",
+    "name_km": "សំឡេងវូសធំ",
+    "duration": 1.54,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes",
+    "original": "swosh-28.flac"
+  },
+  "whoosh/wide-swoosh": {
+    "name": "Wide Swoosh",
+    "name_km": "សំឡេងវូសទូលាយ",
+    "duration": 1.4,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes",
+    "original": "swosh-31.flac"
+  },
+  "whoosh/double-swoosh": {
+    "name": "Double Swoosh",
+    "name_km": "សំឡេងវូសពីរដង",
+    "duration": 1.19,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes",
+    "original": "swosh-35.flac"
+  },
+  "whoosh/deep-swoosh": {
+    "name": "Deep Swoosh",
+    "name_km": "សំឡេងវូសធ្ងន់",
+    "duration": 1.4,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes",
+    "original": "swosh-41.flac"
+  },
+  "whoosh/slow-whoosh": {
+    "name": "Slow Whoosh",
+    "name_km": "សំឡេងហួសយឺត",
+    "duration": 4.48,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes",
+    "original": "swosh-23.flac"
+  },
+  "whoosh/air-whoosh": {
+    "name": "Air Whoosh",
+    "name_km": "សំឡេងខ្យល់បក់កាត់",
+    "duration": 5.25,
+    "license": "CC0-1.0",
+    "author": "pyranostudios",
+    "source": "https://opengameart.org/content/air-whoosh",
+    "original": "whoosh2_0.wav"
+  },
+  "whoosh/mega-swoosh": {
+    "name": "Mega Swoosh",
+    "name_km": "សំឡេងវូសខ្លាំង",
+    "duration": 0.54,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/wind-hit-time-morph",
+    "original": "qubodup-megaswosh1.wav"
+  },
+  "whoosh/mega-swoosh-2": {
+    "name": "Mega Swoosh 2",
+    "name_km": "សំឡេងវូសខ្លាំង ២",
+    "duration": 0.6,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/wind-hit-time-morph",
+    "original": "qubodup-megaswosh2.wav"
+  },
+  "whoosh/slow-motion-swoosh": {
+    "name": "Slow-Motion Swoosh",
+    "name_km": "សំឡេងវូសចលនាយឺត",
+    "duration": 0.98,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/wind-hit-time-morph",
+    "original": "qubodup-slomo1.wav"
+  },
+  "whoosh/whip-swoosh": {
+    "name": "Whip Swoosh",
+    "name_km": "សំឡេងវាត់រំពាត់",
+    "duration": 0.33,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/wind-hit-time-morph",
+    "original": "60009__qubodup__swosh_22.flac"
+  },
+  "whoosh/erase-swipe": {
+    "name": "Erase Swipe",
+    "name_km": "សំឡេងអូសលុប",
+    "duration": 0.55,
+    "license": "CC0-1.0",
+    "author": "Fupi",
+    "source": "https://opengameart.org/content/erase-escape",
+    "original": "erase_0.wav"
+  },
+  "whoosh/blade-swish": {
+    "name": "Blade Swish",
+    "name_km": "សំឡេងដកដាវ",
+    "duration": 0.23,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/rpg-audio",
+    "original": "drawKnife1.ogg"
+  },
+  "whoosh/cloth-swish": {
+    "name": "Cloth Swish",
+    "name_km": "សំឡេងក្រណាត់",
+    "duration": 0.57,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/rpg-audio",
+    "original": "cloth1.ogg"
+  },
+  "whoosh/page-flip": {
+    "name": "Page Flip",
+    "name_km": "សំឡេងបើកទំព័រ",
+    "duration": 0.66,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/rpg-audio",
+    "original": "bookFlip1.ogg"
+  },
+  "whoosh/card-slide": {
+    "name": "Card Slide",
+    "name_km": "សំឡេងរុញសន្លឹកបៀ",
+    "duration": 0.52,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/casino-audio",
+    "original": "card-slide-1.ogg"
+  },
+  "whoosh/card-fan": {
+    "name": "Card Fan",
+    "name_km": "សំឡេងលាតសន្លឹកបៀ",
+    "duration": 1.31,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/casino-audio",
+    "original": "card-fan-2.ogg"
+  },
+  "pop/bubble-pop": {
+    "name": "Bubble Pop",
+    "name_km": "សំឡេងពពុះបែក",
+    "duration": 0.06,
+    "license": "CC0-1.0",
+    "author": "farfadet46",
+    "source": "https://opengameart.org/content/bubbles-pop",
+    "original": "pop.ogg"
+  },
+  "pop/pop": {
+    "name": "Pop",
+    "name_km": "សំឡេងផុស",
+    "duration": 0.19,
+    "license": "CC0-1.0",
+    "author": "wubitog",
+    "source": "https://opengameart.org/content/3-pop-sounds",
+    "original": "pop1.ogg"
+  },
+  "pop/small-pop": {
+    "name": "Small Pop",
+    "name_km": "សំឡេងផុសតូច",
+    "duration": 0.12,
+    "license": "CC0-1.0",
+    "author": "wubitog",
+    "source": "https://opengameart.org/content/3-pop-sounds",
+    "original": "pop2.ogg"
+  },
+  "pop/triple-pop": {
+    "name": "Triple Pop",
+    "name_km": "សំឡេងផុសបីដង",
+    "duration": 2.52,
+    "license": "CC0-1.0",
+    "author": "wubitog",
+    "source": "https://opengameart.org/content/3-pop-sounds",
+    "original": "3pops.ogg"
+  },
+  "pop/light-pop": {
+    "name": "Light Pop",
+    "name_km": "សំឡេងផុសស្រាល",
+    "duration": 0.22,
+    "license": "CC0-1.0",
+    "author": "cogitollc",
+    "source": "https://opengameart.org/content/pop-sounds",
+    "original": "pop1.ogg"
+  },
+  "pop/tiny-pop": {
+    "name": "Tiny Pop",
+    "name_km": "សំឡេងផុសល្អិត",
+    "duration": 0.16,
+    "license": "CC0-1.0",
+    "author": "cogitollc",
+    "source": "https://opengameart.org/content/pop-sounds",
+    "original": "pop5.ogg"
+  },
+  "pop/slide-pop": {
+    "name": "Slide Pop",
+    "name_km": "សំឡេងអូសហើយផុស",
+    "duration": 0.5,
+    "license": "CC0-1.0",
+    "author": "EZduzziteh",
+    "source": "https://opengameart.org/content/a-slide-pop-sound",
+    "original": "slidepop_0.mp3"
+  },
+  "pop/balloon-pop": {
+    "name": "Balloon Pop",
+    "name_km": "សំឡេងប៉េងប៉ោងផ្ទុះ",
+    "duration": 0.56,
+    "license": "CC0-1.0",
+    "author": "AntumDeluge",
+    "source": "https://opengameart.org/content/balloon-sounds",
+    "original": "balloon_pop.flac"
+  },
+  "pop/bloop": {
+    "name": "Bloop",
+    "name_km": "សំឡេងប្លុប",
+    "duration": 0.17,
+    "license": "CC0-1.0",
+    "author": "EZduzziteh",
+    "source": "https://opengameart.org/content/silly-sound-effects",
+    "original": "bloop.mp3"
+  },
+  "pop/plup": {
+    "name": "Plup",
+    "name_km": "សំឡេងប្លិប",
+    "duration": 0.2,
+    "license": "CC0-1.0",
+    "author": "EZduzziteh",
+    "source": "https://opengameart.org/content/silly-sound-effects",
+    "original": "plup.mp3"
+  },
+  "pop/plop": {
+    "name": "Plop",
+    "name_km": "សំឡេងធ្លាក់ទឹក",
+    "duration": 0.13,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/100-cc0-sfx",
+    "original": "plop_01.ogg"
+  },
+  "pop/plop-2": {
+    "name": "Plop 2",
+    "name_km": "សំឡេងធ្លាក់ទឹក ២",
+    "duration": 0.2,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/100-cc0-sfx",
+    "original": "plop_02.ogg"
+  },
+  "pop/drop-pop": {
+    "name": "Drop Pop",
+    "name_km": "សំឡេងតំណក់",
+    "duration": 0.29,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "original": "drop_004.ogg"
+  },
+  "pop/pluck": {
+    "name": "Pluck",
+    "name_km": "សំឡេងដេញខ្សែ",
+    "duration": 0.14,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "original": "pluck_002.ogg"
+  },
+  "pop/click": {
+    "name": "Click",
+    "name_km": "សំឡេងចុច",
+    "duration": 0.11,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "original": "click_001.ogg"
+  },
+  "pop/soft-click": {
+    "name": "Soft Click",
+    "name_km": "សំឡេងចុចស្រាល",
+    "duration": 0.1,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/ui-audio",
+    "original": "click1.ogg"
+  },
+  "pop/switch-click": {
+    "name": "Switch Click",
+    "name_km": "សំឡេងចុចកុងតាក់",
+    "duration": 0.52,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/ui-audio",
+    "original": "switch33.ogg"
+  },
+  "pop/mouse-click": {
+    "name": "Mouse Click",
+    "name_km": "សំឡេងចុចកណ្ដុរ",
+    "duration": 0.06,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/ui-audio",
+    "original": "mouseclick1.ogg"
+  },
+  "pop/button-click": {
+    "name": "Button Click",
+    "name_km": "សំឡេងចុចប៊ូតុង",
+    "duration": 0.35,
+    "license": "CC0-1.0",
+    "author": "Robin Lamb",
+    "source": "https://opengameart.org/content/ui-sound-effects-button-clicks-user-feedback-notifications",
+    "original": "click_1.wav"
+  },
+  "pop/tap": {
+    "name": "Tap",
+    "name_km": "សំឡេងប៉ះ",
+    "duration": 0.23,
+    "license": "CC0-1.0",
+    "author": "Robin Lamb",
+    "source": "https://opengameart.org/content/ui-sound-effects-button-clicks-user-feedback-notifications",
+    "original": "click_2.wav"
+  },
+  "pop/light-switch": {
+    "name": "Light Switch",
+    "name_km": "សំឡេងកុងតាក់ភ្លើង",
+    "duration": 0.22,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/100-cc0-sfx",
+    "original": "switch_02.ogg"
+  },
+  "ui/ding": {
+    "name": "Ding",
+    "name_km": "សំឡេងរោទ៍",
+    "duration": 0.58,
+    "license": "CC0-1.0",
+    "author": "Robin Lamb",
+    "source": "https://opengameart.org/content/ui-sound-effects-button-clicks-user-feedback-notifications",
+    "original": "Ding.wav"
+  },
+  "ui/deep-ding": {
+    "name": "Deep Ding",
+    "name_km": "សំឡេងរោទ៍ធ្ងន់",
+    "duration": 1.6,
+    "license": "CC0-1.0",
+    "author": "Robin Lamb",
+    "source": "https://opengameart.org/content/ui-sound-effects-button-clicks-user-feedback-notifications",
+    "original": "ding_deep.wav"
+  },
+  "ui/chimes": {
+    "name": "Chimes",
+    "name_km": "សំឡេងកណ្ដឹងខ្យល់",
+    "duration": 2.01,
+    "license": "CC0-1.0",
+    "author": "Robin Lamb",
+    "source": "https://opengameart.org/content/ui-sound-effects-button-clicks-user-feedback-notifications",
+    "original": "chimes.wav"
+  },
+  "ui/negative": {
+    "name": "Negative",
+    "name_km": "សំឡេងបដិសេធ",
+    "duration": 0.98,
+    "license": "CC0-1.0",
+    "author": "Robin Lamb",
+    "source": "https://opengameart.org/content/ui-sound-effects-button-clicks-user-feedback-notifications",
+    "original": "negative_sound.wav"
+  },
+  "ui/wrong-answer": {
+    "name": "Wrong Answer",
+    "name_km": "សំឡេងចម្លើយខុស",
+    "duration": 0.62,
+    "license": "CC0-1.0",
+    "author": "Robin Lamb",
+    "source": "https://opengameart.org/content/ui-sound-effects-button-clicks-user-feedback-notifications",
+    "original": "negative_sound2.wav"
+  },
+  "ui/alert-beeps": {
+    "name": "Alert Beeps",
+    "name_km": "សំឡេងប៊ីបព្រមាន",
+    "duration": 0.52,
+    "license": "CC0-1.0",
+    "author": "Robin Lamb",
+    "source": "https://opengameart.org/content/ui-sound-effects-button-clicks-user-feedback-notifications",
+    "original": "alarm2.wav"
+  },
+  "ui/notification": {
+    "name": "Notification",
+    "name_km": "សំឡេងជូនដំណឹង",
+    "duration": 0.91,
+    "license": "CC0-1.0",
+    "author": "frosty ham",
+    "source": "https://opengameart.org/content/alertnotification-sound",
+    "original": "alert.wav"
+  },
+  "ui/kalimba-notification": {
+    "name": "Kalimba Notification",
+    "name_km": "សំឡេងជូនដំណឹងកាលីមបា",
+    "duration": 0.68,
+    "license": "CC0-1.0",
+    "author": "railkill",
+    "source": "https://opengameart.org/content/kalimba-two-notes",
+    "original": "kalimba.wav"
+  },
+  "ui/chime-confirm": {
+    "name": "Chime Confirm",
+    "name_km": "សំឡេងកណ្ដឹងបញ្ជាក់",
+    "duration": 1.17,
+    "license": "CC0-1.0",
+    "author": "MouseBYTE",
+    "source": "https://opengameart.org/content/chimey-ui-sounds",
+    "original": "Chime_Confirm.mp3"
+  },
+  "ui/chime-cancel": {
+    "name": "Chime Cancel",
+    "name_km": "សំឡេងកណ្ដឹងបោះបង់",
+    "duration": 1.0,
+    "license": "CC0-1.0",
+    "author": "MouseBYTE",
+    "source": "https://opengameart.org/content/chimey-ui-sounds",
+    "original": "Chime_Cancel.mp3"
+  },
+  "ui/chime-save": {
+    "name": "Chime Save",
+    "name_km": "សំឡេងកណ្ដឹងរក្សាទុក",
+    "duration": 1.13,
+    "license": "CC0-1.0",
+    "author": "MouseBYTE",
+    "source": "https://opengameart.org/content/chimey-ui-sounds",
+    "original": "Chime_Save.mp3"
+  },
+  "ui/chime-loading": {
+    "name": "Chime Loading",
+    "name_km": "សំឡេងកណ្ដឹងកំពុងផ្ទុក",
+    "duration": 1.45,
+    "license": "CC0-1.0",
+    "author": "MouseBYTE",
+    "source": "https://opengameart.org/content/chimey-ui-sounds",
+    "original": "Chime_Load.mp3"
+  },
+  "ui/success-tune": {
+    "name": "Success Tune",
+    "name_km": "ភ្លេងជោគជ័យ",
+    "duration": 1.89,
+    "license": "CC0-1.0",
+    "author": "flush",
+    "source": "https://opengameart.org/content/16bit-success-sound",
+    "original": "sfx_-_success.ogg"
+  },
+  "ui/keyboard-typing": {
+    "name": "Keyboard Typing",
+    "name_km": "សំឡេងវាយក្ដារចុច",
+    "duration": 5.91,
+    "license": "CC0-1.0",
+    "author": "unicaegames",
+    "source": "https://opengameart.org/content/keyboard-soundpack-1-typing-and-single-keystrokes",
+    "original": "human_vel-004.wav"
+  },
+  "ui/fast-typing": {
+    "name": "Fast Typing",
+    "name_km": "សំឡេងវាយអក្សរលឿន",
+    "duration": 8.0,
+    "license": "CC0-1.0",
+    "author": "unicaegames",
+    "source": "https://opengameart.org/content/keyboard-soundpack-1-typing-and-single-keystrokes",
+    "original": "generated-005_fast.wav"
+  },
+  "ui/key-press": {
+    "name": "Key Press",
+    "name_km": "សំឡេងចុចគ្រាប់ចុច",
+    "duration": 0.25,
+    "license": "CC0-1.0",
+    "author": "unicaegames",
+    "source": "https://opengameart.org/content/keyboard-soundpack-1-typing-and-single-keystrokes",
+    "original": "keypress-001.wav"
+  },
+  "ui/typing": {
+    "name": "Typing",
+    "name_km": "សំឡេងវាយអក្សរ",
+    "duration": 4.99,
+    "license": "CC0-1.0",
+    "author": "johndekale",
+    "source": "https://opengameart.org/content/typing-soundeffect",
+    "original": "typing_0.ogg"
+  },
+  "ui/camera-shutter": {
+    "name": "Camera Shutter",
+    "name_km": "សំឡេងថតរូប",
+    "duration": 0.89,
+    "license": "CC0-1.0",
+    "author": "themightyglider",
+    "source": "https://opengameart.org/content/camera",
+    "original": "photo.ogg"
+  },
+  "ui/confirm": {
+    "name": "Confirm",
+    "name_km": "សំឡេងបញ្ជាក់",
+    "duration": 0.55,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "original": "confirmation_002.ogg"
+  },
+  "ui/error": {
+    "name": "Error",
+    "name_km": "សំឡេងកំហុស",
+    "duration": 0.25,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "original": "error_006.ogg"
+  },
+  "ui/question": {
+    "name": "Question",
+    "name_km": "សំឡេងសំណួរ",
+    "duration": 0.5,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "original": "question_001.ogg"
+  },
+  "ui/glass-ding": {
+    "name": "Glass Ding",
+    "name_km": "សំឡេងកែវរោទ៍",
+    "duration": 0.67,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "original": "glass_004.ogg"
+  },
+  "ui/open": {
+    "name": "Open",
+    "name_km": "សំឡេងបើក",
+    "duration": 0.52,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "original": "maximize_005.ogg"
+  },
+  "ui/close": {
+    "name": "Close",
+    "name_km": "សំឡេងបិទ",
+    "duration": 0.53,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "original": "minimize_005.ogg"
+  },
+  "ui/toggle-switch": {
+    "name": "Toggle Switch",
+    "name_km": "សំឡេងបិទបើក",
+    "duration": 0.16,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/interface-sounds",
+    "original": "switch_001.ogg"
+  },
+  "ui/steel-drum-jingle": {
+    "name": "Steel Drum Jingle",
+    "name_km": "ភ្លេងខ្លីស្គរដែក",
+    "duration": 1.56,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/music-jingles",
+    "original": "jingles_STEEL07.ogg"
+  },
+  "ui/sax-jingle": {
+    "name": "Sax Jingle",
+    "name_km": "ភ្លេងខ្លីសាក់សូហ្វូន",
+    "duration": 1.74,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/music-jingles",
+    "original": "jingles_SAX07.ogg"
+  },
+  "ui/pizzicato-jingle": {
+    "name": "Pizzicato Jingle",
+    "name_km": "ភ្លេងខ្លីវីយូឡុង",
+    "duration": 1.33,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/music-jingles",
+    "original": "jingles_PIZZI07.ogg"
+  },
+  "ui/bell": {
+    "name": "Bell",
+    "name_km": "កណ្ដឹង",
+    "duration": 1.17,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/100-cc0-sfx",
+    "original": "bell_01.ogg"
+  },
+  "ui/bell-ring": {
+    "name": "Bell Ring",
+    "name_km": "សំឡេងកណ្ដឹងរោទ៍",
+    "duration": 1.24,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/100-cc0-sfx",
+    "original": "bell_03.ogg"
+  },
+  "impact/heavy-punch": {
+    "name": "Heavy Punch",
+    "name_km": "សំឡេងដាល់ខ្លាំង",
+    "duration": 0.53,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "original": "impactPunch_heavy_000.ogg"
+  },
+  "impact/punch": {
+    "name": "Punch",
+    "name_km": "សំឡេងដាល់",
+    "duration": 0.31,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "original": "impactPunch_medium_000.ogg"
+  },
+  "impact/wood-knock": {
+    "name": "Wood Knock",
+    "name_km": "សំឡេងគោះឈើ",
+    "duration": 0.32,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "original": "impactWood_heavy_000.ogg"
+  },
+  "impact/metal-clang": {
+    "name": "Metal Clang",
+    "name_km": "សំឡេងដែកប៉ះគ្នា",
+    "duration": 0.17,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "original": "impactMetal_heavy_000.ogg"
+  },
+  "impact/glass-hit": {
+    "name": "Glass Hit",
+    "name_km": "សំឡេងកែវប៉ះ",
+    "duration": 0.25,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "original": "impactGlass_heavy_000.ogg"
+  },
+  "impact/bell-hit": {
+    "name": "Bell Hit",
+    "name_km": "សំឡេងវាយកណ្ដឹង",
+    "duration": 1.21,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "original": "impactBell_heavy_000.ogg"
+  },
+  "impact/soft-thud": {
+    "name": "Soft Thud",
+    "name_km": "សំឡេងធ្លាក់ទន់",
+    "duration": 0.53,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "original": "impactSoft_heavy_000.ogg"
+  },
+  "impact/plate-crash": {
+    "name": "Plate Crash",
+    "name_km": "សំឡេងចានប៉ះ",
+    "duration": 0.5,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/impact-sounds",
+    "original": "impactPlate_heavy_000.ogg"
+  },
+  "impact/body-hit": {
+    "name": "Body Hit",
+    "name_km": "សំឡេងវាយខ្លួន",
+    "duration": 0.59,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/37-hitspunches",
+    "original": "hit01.mp3.flac"
+  },
+  "impact/strong-hit": {
+    "name": "Strong Hit",
+    "name_km": "សំឡេងវាយខ្លាំង",
+    "duration": 0.62,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/37-hitspunches",
+    "original": "hit05.mp3.flac"
+  },
+  "impact/heavy-hit": {
+    "name": "Heavy Hit",
+    "name_km": "សំឡេងវាយធ្ងន់",
+    "duration": 0.73,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/37-hitspunches",
+    "original": "hit08.mp3.flac"
+  },
+  "impact/quick-hit": {
+    "name": "Quick Hit",
+    "name_km": "សំឡេងវាយលឿន",
+    "duration": 0.46,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/37-hitspunches",
+    "original": "hit12.mp3.flac"
+  },
+  "impact/bang": {
+    "name": "Bang",
+    "name_km": "សំឡេងផាំង",
+    "duration": 0.84,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+    "original": "bang_01.ogg"
+  },
+  "impact/cannon-boom": {
+    "name": "Cannon Boom",
+    "name_km": "សំឡេងកាំភ្លើងធំ",
+    "duration": 1.24,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+    "original": "cannon_02.ogg"
+  },
+  "impact/firework-burst": {
+    "name": "Firework Burst",
+    "name_km": "សំឡេងកាំជ្រួចផ្ទុះ",
+    "duration": 2.24,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+    "original": "fw_04.ogg"
+  },
+  "impact/big-explosion": {
+    "name": "Big Explosion",
+    "name_km": "សំឡេងផ្ទុះធំ",
+    "duration": 4.25,
+    "license": "CC0-1.0",
+    "author": "Joth",
+    "source": "https://opengameart.org/content/chunky-explosion",
+    "original": "Chunky Explosion.mp3"
+  },
+  "impact/crunch-explosion": {
+    "name": "Crunch Explosion",
+    "name_km": "សំឡេងផ្ទុះ",
+    "duration": 0.79,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/sci-fi-sounds",
+    "original": "explosionCrunch_000.ogg"
+  },
+  "impact/deep-boom": {
+    "name": "Deep Boom",
+    "name_km": "សំឡេងបន្ទុះធ្ងន់",
+    "duration": 2.01,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/sci-fi-sounds",
+    "original": "lowFrequency_explosion_000.ogg"
+  },
+  "impact/slam": {
+    "name": "Slam",
+    "name_km": "សំឡេងបោកខ្លាំង",
+    "duration": 0.53,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/100-cc0-sfx",
+    "original": "slam_02.ogg"
+  },
+  "impact/gong": {
+    "name": "Gong",
+    "name_km": "គង",
+    "duration": 1.37,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/100-cc0-sfx",
+    "original": "gong_01.ogg"
+  },
+  "impact/door-slam": {
+    "name": "Door Slam",
+    "name_km": "សំឡេងបិទទ្វារខ្លាំង",
+    "duration": 0.69,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/100-cc0-sfx",
+    "original": "door_close_02.ogg"
+  },
+  "impact/kick-thud": {
+    "name": "Kick Thud",
+    "name_km": "សំឡេងស្គរធំ",
+    "duration": 0.87,
+    "license": "CC0-1.0",
+    "author": "fvcalderan",
+    "source": "https://opengameart.org/content/52-cc0-drums-and-synths",
+    "original": "kick0.ogg"
+  },
+  "impact/cymbal-crash": {
+    "name": "Cymbal Crash",
+    "name_km": "សំឡេងឈិង",
+    "duration": 0.66,
+    "license": "CC0-1.0",
+    "author": "fvcalderan",
+    "source": "https://opengameart.org/content/52-cc0-drums-and-synths",
+    "original": "cymbal0.ogg"
+  },
+  "funny/boing": {
+    "name": "Boing",
+    "name_km": "សំឡេងប៊ូង",
+    "duration": 3.39,
+    "license": "CC0-1.0",
+    "author": "Aeva",
+    "source": "https://opengameart.org/content/boing",
+    "original": "boing.flac"
+  },
+  "funny/bung": {
+    "name": "Bung",
+    "name_km": "សំឡេងប៊ុង",
+    "duration": 0.37,
+    "license": "CC0-1.0",
+    "author": "EZduzziteh",
+    "source": "https://opengameart.org/content/boings",
+    "original": "bung_01.mp3"
+  },
+  "funny/bing": {
+    "name": "Bing",
+    "name_km": "សំឡេងប៊ីង",
+    "duration": 0.24,
+    "license": "CC0-1.0",
+    "author": "EZduzziteh",
+    "source": "https://opengameart.org/content/boings",
+    "original": "bing_02.mp3"
+  },
+  "funny/spring-boing": {
+    "name": "Spring Boing",
+    "name_km": "សំឡេងរ៉ឺស័រ",
+    "duration": 0.99,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/100-cc0-sfx",
+    "original": "spring_01.ogg"
+  },
+  "funny/spring-wobble": {
+    "name": "Spring Wobble",
+    "name_km": "សំឡេងរ៉ឺស័រញ័រ",
+    "duration": 0.74,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/100-cc0-sfx",
+    "original": "spring_06.ogg"
+  },
+  "funny/squeak-toy": {
+    "name": "Squeak Toy",
+    "name_km": "សំឡេងតុក្កតាកៅស៊ូ",
+    "duration": 0.78,
+    "license": "CC0-1.0",
+    "author": "bart",
+    "source": "https://opengameart.org/content/squeak-toy-sounds",
+    "original": "squeak toy - squeak1.wav"
+  },
+  "funny/squeak-toy-2": {
+    "name": "Squeak Toy 2",
+    "name_km": "សំឡេងតុក្កតាកៅស៊ូ ២",
+    "duration": 0.85,
+    "license": "CC0-1.0",
+    "author": "bart",
+    "source": "https://opengameart.org/content/squeak-toy-sounds",
+    "original": "squeak toy - squeak3.wav"
+  },
+  "funny/blung": {
+    "name": "Blung",
+    "name_km": "សំឡេងប្លុង",
+    "duration": 0.2,
+    "license": "CC0-1.0",
+    "author": "EZduzziteh",
+    "source": "https://opengameart.org/content/silly-sound-effects",
+    "original": "blung_0.mp3"
+  },
+  "funny/balloon-inflate": {
+    "name": "Balloon Inflate",
+    "name_km": "សំឡេងផ្លុំប៉េងប៉ោង",
+    "duration": 2.19,
+    "license": "CC0-1.0",
+    "author": "AntumDeluge",
+    "source": "https://opengameart.org/content/balloon-sounds",
+    "original": "balloon_inflate.flac"
+  },
+  "funny/toilet-flush": {
+    "name": "Toilet Flush",
+    "name_km": "សំឡេងចុចទឹកបង្គន់",
+    "duration": 3.71,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/100-cc0-sfx",
+    "original": "toilet_02.ogg"
+  },
+  "funny/wobble": {
+    "name": "Wobble",
+    "name_km": "សំឡេងរញ្ជួយ",
+    "duration": 0.75,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/100-cc0-sfx",
+    "original": "weird_04.ogg"
+  },
+  "funny/silly-sound-1": {
+    "name": "Silly Sound 1",
+    "name_km": "សំឡេងកំប្លែង ១",
+    "duration": 0.69,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/30-weird-cc0-sfx",
+    "original": "weird_03.ogg"
+  },
+  "funny/silly-sound-2": {
+    "name": "Silly Sound 2",
+    "name_km": "សំឡេងកំប្លែង ២",
+    "duration": 0.61,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/30-weird-cc0-sfx",
+    "original": "weird_07.ogg"
+  },
+  "funny/silly-sound-3": {
+    "name": "Silly Sound 3",
+    "name_km": "សំឡេងកំប្លែង ៣",
+    "duration": 0.92,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/30-weird-cc0-sfx",
+    "original": "weird_12.ogg"
+  },
+  "funny/silly-sound-4": {
+    "name": "Silly Sound 4",
+    "name_km": "សំឡេងកំប្លែង ៤",
+    "duration": 1.01,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/30-weird-cc0-sfx",
+    "original": "weird_22.ogg"
+  },
+  "funny/silly-sound-5": {
+    "name": "Silly Sound 5",
+    "name_km": "សំឡេងកំប្លែង ៥",
+    "duration": 0.95,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/30-weird-cc0-sfx",
+    "original": "weird_30.ogg"
+  },
+  "funny/cowbell": {
+    "name": "Cowbell",
+    "name_km": "កណ្ដឹងគោ",
+    "duration": 0.4,
+    "license": "CC0-1.0",
+    "author": "fvcalderan",
+    "source": "https://opengameart.org/content/52-cc0-drums-and-synths",
+    "original": "cowbell0.ogg"
+  },
+  "funny/slime-squish": {
+    "name": "Slime Squish",
+    "name_km": "សំឡេងស្លាយ",
+    "duration": 0.51,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/sci-fi-sounds",
+    "original": "slime_000.ogg"
+  },
+  "funny/applause": {
+    "name": "Applause",
+    "name_km": "សំឡេងទះដៃ",
+    "duration": 8.0,
+    "license": "CC0-1.0",
+    "author": "eXpl0it3r",
+    "source": "https://opengameart.org/content/applause-in-a-large-hall-or-church",
+    "original": "applause-clapping-church-crowd-immersive.wav"
+  },
+  "funny/cartoon-fall": {
+    "name": "Cartoon Fall",
+    "name_km": "សំឡេងធ្លាក់បែបតុក្កតា",
+    "duration": 0.8,
+    "license": "CC0-1.0",
+    "author": "Juhani Junkala (SubspaceAudio)",
+    "source": "https://opengameart.org/content/512-sound-effects-8-bit-style",
+    "original": "sfx_sounds_falling1.wav"
+  },
+  "funny/falling-whistle": {
+    "name": "Falling Whistle",
+    "name_km": "សំឡេងហួចធ្លាក់",
+    "duration": 0.98,
+    "license": "CC0-1.0",
+    "author": "Juhani Junkala (SubspaceAudio)",
+    "source": "https://opengameart.org/content/512-sound-effects-8-bit-style",
+    "original": "sfx_wpn_grenadewhistle1.wav"
+  },
+  "riser/synth-riser": {
+    "name": "Synth Riser",
+    "name_km": "សំឡេងស៊ីនថេឡើង",
+    "duration": 1.56,
+    "license": "CC0-1.0",
+    "author": "wobbleboxx",
+    "source": "https://opengameart.org/content/level-up-power-up-coin-get-13-sounds",
+    "original": "Rise04.aif"
+  },
+  "riser/synth-riser-2": {
+    "name": "Synth Riser 2",
+    "name_km": "សំឡេងស៊ីនថេឡើង ២",
+    "duration": 2.08,
+    "license": "CC0-1.0",
+    "author": "wobbleboxx",
+    "source": "https://opengameart.org/content/level-up-power-up-coin-get-13-sounds",
+    "original": "Rise05.aif"
+  },
+  "riser/quick-riser": {
+    "name": "Quick Riser",
+    "name_km": "សំឡេងឡើងលឿន",
+    "duration": 1.17,
+    "license": "CC0-1.0",
+    "author": "wobbleboxx",
+    "source": "https://opengameart.org/content/level-up-power-up-coin-get-13-sounds",
+    "original": "Rise06.aif"
+  },
+  "riser/bright-riser": {
+    "name": "Bright Riser",
+    "name_km": "សំឡេងឡើងភ្លឺ",
+    "duration": 1.71,
+    "license": "CC0-1.0",
+    "author": "wobbleboxx",
+    "source": "https://opengameart.org/content/level-up-power-up-coin-get-13-sounds",
+    "original": "Rise07.aif"
+  },
+  "riser/short-riser": {
+    "name": "Short Riser",
+    "name_km": "សំឡេងឡើងខ្លី",
+    "duration": 0.61,
+    "license": "CC0-1.0",
+    "author": "wobbleboxx",
+    "source": "https://opengameart.org/content/level-up-power-up-coin-get-13-sounds",
+    "original": "Rise01.aif"
+  },
+  "riser/rising-sweep": {
+    "name": "Rising Sweep",
+    "name_km": "សំឡេងបោសឡើង",
+    "duration": 2.15,
+    "license": "CC0-1.0",
+    "author": "wobbleboxx",
+    "source": "https://opengameart.org/content/level-up-power-up-coin-get-13-sounds",
+    "original": "Upper01.aif"
+  },
+  "riser/down-sweep": {
+    "name": "Down Sweep",
+    "name_km": "សំឡេងបោសចុះ",
+    "duration": 0.63,
+    "license": "CC0-1.0",
+    "author": "wobbleboxx",
+    "source": "https://opengameart.org/content/level-up-power-up-coin-get-13-sounds",
+    "original": "Downer01.aif"
+  },
+  "riser/sweep-fx": {
+    "name": "Sweep FX",
+    "name_km": "សំឡេងបោស",
+    "duration": 1.7,
+    "license": "CC0-1.0",
+    "author": "wobbleboxx",
+    "source": "https://opengameart.org/content/level-up-power-up-coin-get-13-sounds",
+    "original": "FX02.aif"
+  },
+  "riser/power-rise": {
+    "name": "Power Rise",
+    "name_km": "សំឡេងថាមពលឡើង",
+    "duration": 1.32,
+    "license": "CC0-1.0",
+    "author": "Spring Spring",
+    "source": "https://opengameart.org/content/power-up-sound-effects",
+    "original": "power_up_sound_v1_0.ogg"
+  },
+  "riser/reverse-cymbal": {
+    "name": "Reverse Cymbal",
+    "name_km": "សំឡេងឈិងបញ្ច្រាស",
+    "duration": 0.64,
+    "license": "CC0-1.0",
+    "author": "fvcalderan",
+    "source": "https://opengameart.org/content/52-cc0-drums-and-synths",
+    "original": "cymbal0.ogg"
+  },
+  "riser/reverse-whoosh": {
+    "name": "Reverse Whoosh",
+    "name_km": "សំឡេងហួសបញ្ច្រាស",
+    "duration": 4.46,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes",
+    "original": "swosh-23.flac"
+  },
+  "riser/reverse-boom": {
+    "name": "Reverse Boom",
+    "name_km": "សំឡេងផ្ទុះបញ្ច្រាស",
+    "duration": 4.25,
+    "license": "CC0-1.0",
+    "author": "Joth",
+    "source": "https://opengameart.org/content/chunky-explosion",
+    "original": "Chunky Explosion.mp3"
+  },
+  "riser/reverse-bell": {
+    "name": "Reverse Bell",
+    "name_km": "សំឡេងកណ្ដឹងបញ្ច្រាស",
+    "duration": 1.24,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/100-cc0-sfx",
+    "original": "bell_03.ogg"
+  },
+  "riser/time-rewind": {
+    "name": "Time Rewind",
+    "name_km": "សំឡេងត្រឡប់ពេលវេលា",
+    "duration": 8.0,
+    "license": "CC0-1.0",
+    "author": "isaiah658",
+    "source": "https://opengameart.org/content/reversing-time-stuck-in-time",
+    "original": "Reverse-Time-Loop-isaiah658.wav"
+  },
+  "riser/energy-swell": {
+    "name": "Energy Swell",
+    "name_km": "សំឡេងថាមពលកើនឡើង",
+    "duration": 0.79,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/sci-fi-sounds",
+    "original": "forceField_000.ogg"
+  },
+  "riser/portal-transition": {
+    "name": "Portal Transition",
+    "name_km": "សំឡេងឆ្លងច្រក",
+    "duration": 1.41,
+    "license": "CC0-1.0",
+    "author": "Juhani Junkala (SubspaceAudio)",
+    "source": "https://opengameart.org/content/512-sound-effects-8-bit-style",
+    "original": "sfx_movement_portal1.wav"
+  },
+  "nature/rain": {
+    "name": "Rain",
+    "name_km": "ភ្លៀង",
+    "duration": 27.0,
+    "license": "CC0-1.0",
+    "author": "Ylmir",
+    "source": "https://opengameart.org/content/rain-loopable",
+    "original": "1.ogg"
+  },
+  "nature/steady-rain": {
+    "name": "Steady Rain",
+    "name_km": "ភ្លៀងធ្លាក់ជាប់",
+    "duration": 26.0,
+    "license": "CC0-1.0",
+    "author": "Ylmir",
+    "source": "https://opengameart.org/content/rain-loopable",
+    "original": "2.ogg"
+  },
+  "nature/rain-on-window": {
+    "name": "Rain on Window",
+    "name_km": "ភ្លៀងលើកញ្ចក់បង្អួច",
+    "duration": 10.87,
+    "license": "CC0-1.0",
+    "author": "alxl",
+    "source": "https://opengameart.org/content/rain-on-window-loop",
+    "original": "rain_on_window_loop.wav"
+  },
+  "nature/rain-and-thunder": {
+    "name": "Rain and Thunder",
+    "name_km": "ភ្លៀង និងផ្គរលាន់",
+    "duration": 30.0,
+    "license": "CC0-1.0",
+    "author": "WuxiaScrub",
+    "source": "https://opengameart.org/content/rain-long-thunder",
+    "original": "rain-thunder.ogg"
+  },
+  "nature/birds-chirping": {
+    "name": "Birds Chirping",
+    "name_km": "សត្វស្លាបយំ",
+    "duration": 29.88,
+    "license": "CC0-1.0",
+    "author": "isaiah658",
+    "source": "https://opengameart.org/content/ambient-bird-sounds",
+    "original": "birds-isaiah658_0.ogg"
+  },
+  "nature/bird-chirp": {
+    "name": "Bird Chirp",
+    "name_km": "សំឡេងសត្វស្លាប",
+    "duration": 2.35,
+    "license": "CC0-1.0",
+    "author": "syncopika",
+    "source": "https://opengameart.org/content/bird-chirping-sounds",
+    "original": "birdchirping071414.wav"
+  },
+  "nature/crickets-at-night": {
+    "name": "Crickets at Night",
+    "name_km": "ចង្រិតយំពេលយប់",
+    "duration": 11.45,
+    "license": "CC0-1.0",
+    "author": "Wolfgang_",
+    "source": "https://opengameart.org/content/crickets-ambient-noise-loopable",
+    "original": "crickets_1.mp3"
+  },
+  "nature/fire-crackle": {
+    "name": "Fire Crackle",
+    "name_km": "សំឡេងភ្លើងឆេះ",
+    "duration": 2.88,
+    "license": "CC0-1.0",
+    "author": "AntumDeluge",
+    "source": "https://opengameart.org/content/fire-crackling",
+    "original": "fire-1.wav"
+  },
+  "nature/water-drips": {
+    "name": "Water Drips",
+    "name_km": "ទឹកស្រក់",
+    "duration": 20.0,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/dripping-water-loop",
+    "original": "atmosbasement.mp3_.flac"
+  },
+  "nature/wave": {
+    "name": "Wave",
+    "name_km": "រលក",
+    "duration": 1.41,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/water-waves",
+    "original": "wave_01_cc0-11505__transitking__wavesound.flac"
+  },
+  "nature/beach-wave": {
+    "name": "Beach Wave",
+    "name_km": "រលកឆ្នេរ",
+    "duration": 2.18,
+    "license": "CC0-1.0",
+    "author": "qubodup",
+    "source": "https://opengameart.org/content/beach-ocean-waves",
+    "original": "wave_02_cc0-18363__jasinski__alkaibeach.flac"
+  },
+  "nature/wind": {
+    "name": "Wind",
+    "name_km": "ខ្យល់បក់",
+    "duration": 20.0,
+    "license": "CC0-1.0",
+    "author": "Luke.RUSTLTD",
+    "source": "https://opengameart.org/content/wind1",
+    "original": "wind1.wav"
+  },
+  "nature/strong-wind": {
+    "name": "Strong Wind",
+    "name_km": "ខ្យល់បក់ខ្លាំង",
+    "duration": 20.0,
+    "license": "CC0-1.0",
+    "author": "Luke.RUSTLTD",
+    "source": "https://opengameart.org/content/wind1",
+    "original": "wind3.wav"
+  },
+  "nature/park-birds": {
+    "name": "Park Birds",
+    "name_km": "សត្វស្លាបក្នុងសួន",
+    "duration": 30.0,
+    "license": "CC0-1.0",
+    "author": "Thimras",
+    "source": "https://opengameart.org/content/park-ambiences",
+    "original": "park_ambience_birds.wav"
+  },
+  "nature/river-stream": {
+    "name": "River Stream",
+    "name_km": "ទឹកស្ទឹងហូរ",
+    "duration": 30.0,
+    "license": "CC0-1.0",
+    "author": "Thimras",
+    "source": "https://opengameart.org/content/park-ambiences",
+    "original": "park_ambience_river.wav"
+  },
+  "nature/water-splash": {
+    "name": "Water Splash",
+    "name_km": "ទឹកខ្ទាត",
+    "duration": 0.55,
+    "license": "CC0-1.0",
+    "author": "rubberduck",
+    "source": "https://opengameart.org/content/100-cc0-sfx",
+    "original": "splash_01.ogg"
+  },
+  "money/coin-pling": {
+    "name": "Coin Pling",
+    "name_km": "សំឡេងកាក់",
+    "duration": 0.25,
+    "license": "CC0-1.0",
+    "author": "Fupi",
+    "source": "https://opengameart.org/content/plingy-coin",
+    "original": "coin.wav"
+  },
+  "money/bag-of-coins": {
+    "name": "Bag of Coins",
+    "name_km": "ថង់កាក់",
+    "duration": 1.75,
+    "license": "CC0-1.0",
+    "author": "Amarikah",
+    "source": "https://opengameart.org/content/sack-of-gold",
+    "original": "gold_sack.wav"
+  },
+  "money/coin-splash": {
+    "name": "Coin Splash",
+    "name_km": "កាក់ខ្ចាយ",
+    "duration": 0.32,
+    "license": "CC0-1.0",
+    "author": "LordTomorrow",
+    "source": "https://opengameart.org/content/coin-splash",
+    "original": "coinsplash_0.ogg"
+  },
+  "money/coin-drop": {
+    "name": "Coin Drop",
+    "name_km": "កាក់ធ្លាក់",
+    "duration": 0.54,
+    "license": "CC0-1.0",
+    "author": "Vinrax",
+    "source": "https://opengameart.org/content/coin-drop",
+    "original": "coin_drop.flac"
+  },
+  "money/purchase": {
+    "name": "Purchase",
+    "name_km": "សំឡេងទិញ",
+    "duration": 1.09,
+    "license": "CC0-1.0",
+    "author": "Spring Spring",
+    "source": "https://opengameart.org/content/purchasing-sound-effect",
+    "original": "snd_purchase_0.wav"
+  },
+  "money/coin-clink": {
+    "name": "Coin Clink",
+    "name_km": "កាក់ប៉ះគ្នា",
+    "duration": 0.42,
+    "license": "CC0-1.0",
+    "author": "StarNinjas",
+    "source": "https://opengameart.org/content/12-coin-sound-effects",
+    "original": "coin.1.ogg"
+  },
+  "money/coin-clink-2": {
+    "name": "Coin Clink 2",
+    "name_km": "កាក់ប៉ះគ្នា ២",
+    "duration": 0.55,
+    "license": "CC0-1.0",
+    "author": "StarNinjas",
+    "source": "https://opengameart.org/content/12-coin-sound-effects",
+    "original": "coin.5.ogg"
+  },
+  "money/coin-clink-3": {
+    "name": "Coin Clink 3",
+    "name_km": "កាក់ប៉ះគ្នា ៣",
+    "duration": 0.47,
+    "license": "CC0-1.0",
+    "author": "StarNinjas",
+    "source": "https://opengameart.org/content/12-coin-sound-effects",
+    "original": "coin.11.ogg"
+  },
+  "money/coin-get": {
+    "name": "Coin Get",
+    "name_km": "ទទួលបានកាក់",
+    "duration": 0.86,
+    "license": "CC0-1.0",
+    "author": "wobbleboxx",
+    "source": "https://opengameart.org/content/level-up-power-up-coin-get-13-sounds",
+    "original": "Coin01.aif"
+  },
+  "money/coins-in-hand": {
+    "name": "Coins in Hand",
+    "name_km": "កាក់ក្នុងដៃ",
+    "duration": 0.72,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/rpg-audio",
+    "original": "handleCoins.ogg"
+  },
+  "money/chips-stack": {
+    "name": "Chips Stack",
+    "name_km": "បន្តុបឈីប",
+    "duration": 0.38,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/casino-audio",
+    "original": "chips-stack-3.ogg"
+  },
+  "money/chips-shuffle": {
+    "name": "Chips Shuffle",
+    "name_km": "សំឡេងក្រឡុកឈីប",
+    "duration": 0.84,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/casino-audio",
+    "original": "chips-handle-5.ogg"
+  },
+  "money/money-handling": {
+    "name": "Money Handling",
+    "name_km": "សំឡេងកាន់លុយ",
+    "duration": 1.63,
+    "license": "CC0-1.0",
+    "author": "OwlishMedia",
+    "source": "https://opengameart.org/content/202-more-sound-effects",
+    "original": "Money_37.wav"
+  },
+  "money/money-handling-2": {
+    "name": "Money Handling 2",
+    "name_km": "សំឡេងកាន់លុយ ២",
+    "duration": 1.37,
+    "license": "CC0-1.0",
+    "author": "OwlishMedia",
+    "source": "https://opengameart.org/content/202-more-sound-effects",
+    "original": "Money_36.wav"
+  },
+  "money/money-handling-3": {
+    "name": "Money Handling 3",
+    "name_km": "សំឡេងកាន់លុយ ៣",
+    "duration": 1.16,
+    "license": "CC0-1.0",
+    "author": "OwlishMedia",
+    "source": "https://opengameart.org/content/202-more-sound-effects",
+    "original": "Money_16.wav"
+  },
+  "game/8bit-coin": {
+    "name": "8-bit Coin",
+    "name_km": "កាក់ 8-bit",
+    "duration": 0.36,
+    "license": "CC0-1.0",
+    "author": "Luke.RUSTLTD",
+    "source": "https://opengameart.org/content/10-8bit-coin-sounds",
+    "original": "coin1.wav"
+  },
+  "game/8bit-coin-2": {
+    "name": "8-bit Coin 2",
+    "name_km": "កាក់ 8-bit ២",
+    "duration": 0.35,
+    "license": "CC0-1.0",
+    "author": "Luke.RUSTLTD",
+    "source": "https://opengameart.org/content/10-8bit-coin-sounds",
+    "original": "coin4.wav"
+  },
+  "game/win-fanfare": {
+    "name": "Win Fanfare",
+    "name_km": "ភ្លេងឈ្នះ",
+    "duration": 1.97,
+    "license": "CC0-1.0",
+    "author": "Listener",
+    "source": "https://opengameart.org/content/win-sound-effect",
+    "original": "Win sound.wav"
+  },
+  "game/item-get": {
+    "name": "Item Get",
+    "name_km": "ទទួលបានរបស់",
+    "duration": 4.77,
+    "license": "CC0-1.0",
+    "author": "congusbongus",
+    "source": "https://opengameart.org/content/new-thing-get",
+    "original": "newthingget_0.ogg"
+  },
+  "game/level-up-chime": {
+    "name": "Level Up Chime",
+    "name_km": "សំឡេងឡើងកម្រិត",
+    "duration": 1.62,
+    "license": "CC0-1.0",
+    "author": "MouseBYTE",
+    "source": "https://opengameart.org/content/chimey-ui-sounds",
+    "original": "Chime_LevelUp.mp3"
+  },
+  "game/power-up": {
+    "name": "Power Up",
+    "name_km": "បង្កើនថាមពល",
+    "duration": 0.98,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/digital-audio",
+    "original": "powerUp1.ogg"
+  },
+  "game/power-up-2": {
+    "name": "Power Up 2",
+    "name_km": "បង្កើនថាមពល ២",
+    "duration": 0.89,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/digital-audio",
+    "original": "powerUp3.ogg"
+  },
+  "game/phaser-up": {
+    "name": "Phaser Up",
+    "name_km": "សំឡេងហ្វាស៊ែរឡើង",
+    "duration": 0.42,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/digital-audio",
+    "original": "phaserUp1.ogg"
+  },
+  "game/phaser-down": {
+    "name": "Phaser Down",
+    "name_km": "សំឡេងហ្វាស៊ែរចុះ",
+    "duration": 0.37,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/digital-audio",
+    "original": "phaserDown1.ogg"
+  },
+  "game/laser-shot": {
+    "name": "Laser Shot",
+    "name_km": "បាញ់ឡាស៊ែរ",
+    "duration": 0.79,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/digital-audio",
+    "original": "laser1.ogg"
+  },
+  "game/laser-zap": {
+    "name": "Laser Zap",
+    "name_km": "ឡាស៊ែរហ្សាប",
+    "duration": 0.67,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/digital-audio",
+    "original": "laser5.ogg"
+  },
+  "game/zap-up": {
+    "name": "Zap Up",
+    "name_km": "សំឡេងហ្សាបឡើង",
+    "duration": 1.11,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/digital-audio",
+    "original": "zapThreeToneUp.ogg"
+  },
+  "game/zap-down": {
+    "name": "Zap Down",
+    "name_km": "សំឡេងហ្សាបចុះ",
+    "duration": 1.25,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/digital-audio",
+    "original": "zapThreeToneDown.ogg"
+  },
+  "game/jump-blip": {
+    "name": "Jump Blip",
+    "name_km": "សំឡេងលោត",
+    "duration": 0.38,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/digital-audio",
+    "original": "phaseJump1.ogg"
+  },
+  "game/pep-blip": {
+    "name": "Pep Blip",
+    "name_km": "សំឡេងប៊្លីប",
+    "duration": 0.34,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/digital-audio",
+    "original": "pepSound1.ogg"
+  },
+  "game/three-tone": {
+    "name": "Three Tone",
+    "name_km": "សំឡេងបីតោន",
+    "duration": 0.52,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/digital-audio",
+    "original": "threeTone1.ogg"
+  },
+  "game/8bit-victory-jingle": {
+    "name": "8-bit Victory Jingle",
+    "name_km": "ភ្លេងឈ្នះ 8-bit",
+    "duration": 1.72,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/music-jingles",
+    "original": "jingles_NES00.ogg"
+  },
+  "game/8bit-jingle": {
+    "name": "8-bit Jingle",
+    "name_km": "ភ្លេងខ្លី 8-bit",
+    "duration": 1.03,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/music-jingles",
+    "original": "jingles_NES13.ogg"
+  },
+  "game/retro-laser": {
+    "name": "Retro Laser",
+    "name_km": "ឡាស៊ែរបុរាណ",
+    "duration": 0.24,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/sci-fi-sounds",
+    "original": "laserRetro_000.ogg"
+  },
+  "game/dice-shake": {
+    "name": "Dice Shake",
+    "name_km": "ក្រឡុកគ្រាប់ឡុកឡាក់",
+    "duration": 1.34,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/casino-audio",
+    "original": "dice-shake-1.ogg"
+  },
+  "game/dice-roll": {
+    "name": "Dice Roll",
+    "name_km": "បោះគ្រាប់ឡុកឡាក់",
+    "duration": 0.58,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/casino-audio",
+    "original": "dice-throw-1.ogg"
+  },
+  "game/card-shuffle": {
+    "name": "Card Shuffle",
+    "name_km": "សាប់បៀ",
+    "duration": 3.06,
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "source": "https://kenney.nl/assets/casino-audio",
+    "original": "card-shuffle.ogg"
+  },
+  "game/8bit-jump": {
+    "name": "8-bit Jump",
+    "name_km": "លោត 8-bit",
+    "duration": 0.15,
+    "license": "CC0-1.0",
+    "author": "Juhani Junkala (SubspaceAudio)",
+    "source": "https://opengameart.org/content/512-sound-effects-8-bit-style",
+    "original": "sfx_movement_jump1.wav"
+  },
+  "game/8bit-jump-2": {
+    "name": "8-bit Jump 2",
+    "name_km": "លោត 8-bit ២",
+    "duration": 0.12,
+    "license": "CC0-1.0",
+    "author": "Juhani Junkala (SubspaceAudio)",
+    "source": "https://opengameart.org/content/512-sound-effects-8-bit-style",
+    "original": "sfx_movement_jump10.wav"
+  },
+  "game/8bit-fanfare": {
+    "name": "8-bit Fanfare",
+    "name_km": "ភ្លេងជ័យជម្នះ 8-bit",
+    "duration": 0.52,
+    "license": "CC0-1.0",
+    "author": "Juhani Junkala (SubspaceAudio)",
+    "source": "https://opengameart.org/content/512-sound-effects-8-bit-style",
+    "original": "sfx_sounds_fanfare1.wav"
+  },
+  "game/8bit-fanfare-2": {
+    "name": "8-bit Fanfare 2",
+    "name_km": "ភ្លេងជ័យជម្នះ 8-bit ២",
+    "duration": 0.29,
+    "license": "CC0-1.0",
+    "author": "Juhani Junkala (SubspaceAudio)",
+    "source": "https://opengameart.org/content/512-sound-effects-8-bit-style",
+    "original": "sfx_sounds_fanfare3.wav"
+  },
+  "game/8bit-power-up": {
+    "name": "8-bit Power Up",
+    "name_km": "បង្កើនថាមពល 8-bit",
+    "duration": 0.84,
+    "license": "CC0-1.0",
+    "author": "Juhani Junkala (SubspaceAudio)",
+    "source": "https://opengameart.org/content/512-sound-effects-8-bit-style",
+    "original": "sfx_sounds_powerup1.wav"
+  },
+  "game/8bit-explosion": {
+    "name": "8-bit Explosion",
+    "name_km": "ផ្ទុះ 8-bit",
+    "duration": 0.61,
+    "license": "CC0-1.0",
+    "author": "Juhani Junkala (SubspaceAudio)",
+    "source": "https://opengameart.org/content/512-sound-effects-8-bit-style",
+    "original": "sfx_exp_short_hard1.wav"
+  },
+  "game/8bit-lose": {
+    "name": "8-bit Lose",
+    "name_km": "ចាញ់ 8-bit",
+    "duration": 1.45,
+    "license": "CC0-1.0",
+    "author": "Juhani Junkala (SubspaceAudio)",
+    "source": "https://opengameart.org/content/512-sound-effects-8-bit-style",
+    "original": "sfx_sounds_negative1.wav"
+  },
+  "game/8bit-error": {
+    "name": "8-bit Error",
+    "name_km": "កំហុស 8-bit",
+    "duration": 0.33,
+    "license": "CC0-1.0",
+    "author": "Juhani Junkala (SubspaceAudio)",
+    "source": "https://opengameart.org/content/512-sound-effects-8-bit-style",
+    "original": "sfx_sounds_error1.wav"
+  },
+  "game/8bit-menu-select": {
+    "name": "8-bit Menu Select",
+    "name_km": "ជ្រើសម៉ឺនុយ 8-bit",
+    "duration": 0.36,
+    "license": "CC0-1.0",
+    "author": "Juhani Junkala (SubspaceAudio)",
+    "source": "https://opengameart.org/content/512-sound-effects-8-bit-style",
+    "original": "sfx_menu_select1.wav"
+  },
+  "game/8bit-pause": {
+    "name": "8-bit Pause",
+    "name_km": "ផ្អាក 8-bit",
+    "duration": 0.26,
+    "license": "CC0-1.0",
+    "author": "Juhani Junkala (SubspaceAudio)",
+    "source": "https://opengameart.org/content/512-sound-effects-8-bit-style",
+    "original": "sfx_sounds_pause1_in.wav"
+  },
+  "game/8bit-coin-shower": {
+    "name": "8-bit Coin Shower",
+    "name_km": "កាក់ធ្លាក់ច្រើន 8-bit",
+    "duration": 0.7,
+    "license": "CC0-1.0",
+    "author": "Juhani Junkala (SubspaceAudio)",
+    "source": "https://opengameart.org/content/512-sound-effects-8-bit-style",
+    "original": "sfx_coin_cluster1.wav"
+  }
+}

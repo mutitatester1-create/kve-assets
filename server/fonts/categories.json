@@ -1,0 +1,30 @@
+{
+  "khmer-classic": {
+    "name": "Khmer Classic",
+    "name_km": "ខ្មែរបុរាណ"
+  },
+  "khmer-modern": {
+    "name": "Khmer Modern",
+    "name_km": "ខ្មែរទំនើប"
+  },
+  "khmer-decorative": {
+    "name": "Khmer Decorative",
+    "name_km": "ខ្មែរតុបតែង"
+  },
+  "latin-bold": {
+    "name": "Bold",
+    "name_km": "អក្សរដិត"
+  },
+  "latin-script": {
+    "name": "Script",
+    "name_km": "អក្សរដៃ"
+  },
+  "latin-fun": {
+    "name": "Fun",
+    "name_km": "កំសាន្ត"
+  },
+  "latin-elegant": {
+    "name": "Elegant",
+    "name_km": "ប្រណីត"
+  }
+}

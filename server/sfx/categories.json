@@ -1,0 +1,42 @@
+{
+  "meme": {
+    "name": "Meme",
+    "name_km": "មីម"
+  },
+  "whoosh": {
+    "name": "Whoosh & Transitions",
+    "name_km": "សំឡេងផ្លាស់ប្តូរ"
+  },
+  "pop": {
+    "name": "Pops & Clicks",
+    "name_km": "សំឡេងផ្ទុះតូច និងចុច"
+  },
+  "ui": {
+    "name": "Notifications & UI",
+    "name_km": "សំឡេងជូនដំណឹង"
+  },
+  "impact": {
+    "name": "Impacts & Hits",
+    "name_km": "សំឡេងទង្គិច និងវាយ"
+  },
+  "funny": {
+    "name": "Funny & Cartoon",
+    "name_km": "សំឡេងកំប្លែង"
+  },
+  "riser": {
+    "name": "Risers & Sweeps",
+    "name_km": "សំឡេងឡើងតឹងតែង"
+  },
+  "nature": {
+    "name": "Nature & Ambience",
+    "name_km": "សំឡេងធម្មជាតិ"
+  },
+  "money": {
+    "name": "Money & Coins",
+    "name_km": "សំឡេងលុយ និងកាក់"
+  },
+  "game": {
+    "name": "Game & 8-bit",
+    "name_km": "សំឡេងហ្គេម"
+  }
+}
